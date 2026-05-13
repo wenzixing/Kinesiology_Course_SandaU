@@ -1,0 +1,607 @@
+# ============================================================
+# 运动学知识图谱 — 知识关系
+# 定义知识点之间的有向边（关系）
+# ============================================================
+# 关系类型说明：
+#   prerequisite: 前置关系（学习A前需先学习B）
+#   contains: 包含关系（A包含B）
+#   relates_to: 相关关系（A与B相关）
+#   applies_to: 应用关系（A应用于B）
+#   causes: 因果关系（A导致B）
+# ============================================================
+
+edges:
+
+  # ============================================================
+  # 绪论模块内部关系
+  # ============================================================
+
+  - source: KE_004
+    target: KE_005
+    type: prerequisite
+    note: 骨骼运动学是关节运动学的基础
+
+  - source: KE_005
+    target: KE_006
+    type: contains
+    note: 关节运动学包含三种运动形式
+
+  - source: KE_006
+    target: KE_007
+    type: prerequisite
+    note: 理解运动形式是凹凸定律的基础
+
+  - source: KE_007
+    target: KE_116
+    type: applies_to
+    note: 凹凸定律应用于关节松动术
+
+  - source: KE_002
+    target: KE_004
+    type: prerequisite
+    note: 运动平面与轴是骨骼运动学基础
+
+  - source: KE_022
+    target: KE_023
+    type: contains
+    note: 臂丛包含正中神经
+
+  - source: KE_022
+    target: KE_024
+    type: contains
+    note: 臂丛包含尺神经
+
+  - source: KE_022
+    target: KE_025
+    type: contains
+    note: 臂丛包含桡神经
+
+  - source: KE_022
+    target: KE_026
+    type: contains
+    note: 臂丛包含腋神经
+
+  # ============================================================
+  # 上肢模块内部关系
+  # ============================================================
+
+  - source: KE_030
+    target: KE_031
+    type: contains
+    note: 广义肩关节包含胸锁关节
+
+  - source: KE_030
+    target: KE_032
+    type: contains
+    note: 广义肩关节包含肩锁关节
+
+  - source: KE_030
+    target: KE_033
+    type: contains
+    note: 广义肩关节包含肩胛胸壁关节
+
+  - source: KE_030
+    target: KE_034
+    type: contains
+    note: 广义肩关节包含盂肱关节
+
+  - source: KE_034
+    target: KE_035
+    type: relates_to
+    note: 盂肱关节稳定性依赖韧带结构
+
+  - source: KE_034
+    target: KE_036
+    type: relates_to
+    note: 盂肱关节动态稳定依赖肩袖
+
+  - source: KE_036
+    target: KE_044
+    type: relates_to
+    note: 肩袖是横向稳定主力
+
+  - source: KE_033
+    target: KE_037
+    type: prerequisite
+    note: 肩胛胸壁关节运动是肩肱节律基础
+
+  - source: KE_034
+    target: KE_037
+    type: prerequisite
+    note: 盂肱关节运动是肩肱节律基础
+
+  - source: KE_039
+    target: KE_043
+    type: causes
+    note: 前锯肌无力导致翼状肩
+
+  - source: KE_036
+    target: KE_042
+    type: relates_to
+    note: 肩袖损伤与肩峰下撞击相关
+
+  - source: KE_038
+    target: KE_040
+    type: prerequisite
+    note: 上抬三阶段是肌肉协同分析基础
+
+  - source: KE_050
+    target: KE_051
+    type: contains
+    note: 肘关节包含骨性结构
+
+  - source: KE_050
+    target: KE_052
+    type: contains
+    note: 肘关节包含韧带结构
+
+  - source: KE_052
+    target: KE_056
+    type: relates_to
+    note: 肘关节韧带与网球肘相关
+
+  - source: KE_054
+    target: KE_056
+    type: causes
+    note: 腕伸肌反复收缩导致网球肘
+
+  - source: KE_055
+    target: KE_050
+    type: relates_to
+    note: 骨间膜与肘关节稳定相关
+
+  - source: KE_058
+    target: KE_059
+    type: contains
+    note: 腕关节包含腕骨结构
+
+  - source: KE_058
+    target: KE_060
+    type: contains
+    note: 腕关节包含运动特征
+
+  - source: KE_058
+    target: KE_061
+    type: contains
+    note: 腕关节包含韧带结构
+
+  - source: KE_062
+    target: KE_068
+    type: causes
+    note: 腕管结构异常导致腕管综合征
+
+  - source: KE_063
+    target: KE_064
+    type: prerequisite
+    note: 手骨是手部关节基础
+
+  - source: KE_064
+    target: KE_065
+    type: contains
+    note: 手部关节包含拇指腕掌关节
+
+  - source: KE_066
+    target: KE_067
+    type: relates_to
+    note: 腕手肌肉与手固有肌协同
+
+  - source: KE_023
+    target: KE_068
+    type: causes
+    note: 正中神经与腕管综合征相关
+
+  # ============================================================
+  # 躯干模块内部关系
+  # ============================================================
+
+  - source: KE_240
+    target: KE_241
+    type: contains
+    note: 脊柱包含椎骨结构
+
+  - source: KE_240
+    target: KE_242
+    type: contains
+    note: 脊柱包含生理弯曲
+
+  - source: KE_240
+    target: KE_243
+    type: contains
+    note: 脊柱包含椎间盘
+
+  - source: KE_240
+    target: KE_244
+    type: contains
+    note: 脊柱包含关节突关节
+
+  - source: KE_240
+    target: KE_246
+    type: contains
+    note: 脊柱包含韧带结构
+
+  - source: KE_243
+    target: KE_245
+    type: relates_to
+    note: 椎间盘与椎间孔相关
+
+  - source: KE_230
+    target: KE_232
+    type: prerequisite
+    note: 脊柱稳定性是肌肉协同基础
+
+  - source: KE_232
+    target: KE_233
+    type: contains
+    note: 肌肉协同包含Local/Global系统
+
+  - source: KE_233
+    target: KE_123
+    type: applies_to
+    note: Local/Global系统应用于核心训练
+
+  - source: KE_247
+    target: KE_242
+    type: relates_to
+    note: 颈椎运动与生理弯曲相关
+
+  - source: KE_248
+    target: KE_242
+    type: relates_to
+    note: 胸椎运动与生理弯曲相关
+
+  - source: KE_249
+    target: KE_242
+    type: relates_to
+    note: 腰椎运动与生理弯曲相关
+
+  - source: KE_234
+    target: KE_249
+    type: relates_to
+    note: 骶髂关节与腰椎运动相关
+
+  # ============================================================
+  # 下肢模块内部关系
+  # ============================================================
+
+  - source: KE_070
+    target: KE_071
+    type: contains
+    note: 髋关节包含股骨形态
+
+  - source: KE_070
+    target: KE_072
+    type: contains
+    note: 髋关节包含韧带结构
+
+  - source: KE_070
+    target: KE_073
+    type: contains
+    note: 髋关节包含运动形式
+
+  - source: KE_071
+    target: KE_077
+    type: causes
+    note: 颈干角/前倾角异常影响下肢力线
+
+  - source: KE_074
+    target: KE_075
+    type: relates_to
+    note: 髋周肌肉与骨盆位置维持相关
+
+  - source: KE_074
+    target: KE_076
+    type: relates_to
+    note: 臀中肌与单腿支撑稳定相关
+
+  - source: KE_080
+    target: KE_081
+    type: contains
+    note: 膝关节包含韧带结构
+
+  - source: KE_080
+    target: KE_082
+    type: contains
+    note: 膝关节包含半月板
+
+  - source: KE_080
+    target: KE_085
+    type: contains
+    note: 膝关节包含髌股关节
+
+  - source: KE_081
+    target: KE_083
+    type: relates_to
+    note: ACL与螺旋归位机制相关
+
+  - source: KE_084
+    target: KE_085
+    type: relates_to
+    note: Q角与髌股关节相关
+
+  - source: KE_090
+    target: KE_091
+    type: contains
+    note: 踝关节包含韧带结构
+
+  - source: KE_090
+    target: KE_092
+    type: relates_to
+    note: 踝关节与距下关节协同
+
+  - source: KE_093
+    target: KE_094
+    type: relates_to
+    note: 足弓与踝足肌肉相关
+
+  - source: KE_007
+    target: KE_095
+    type: applies_to
+    note: 凹凸定律应用于踝关节
+
+  # ============================================================
+  # 步态模块内部关系
+  # ============================================================
+
+  - source: KE_100
+    target: KE_101
+    type: contains
+    note: 步态周期包含步态参数
+
+  - source: KE_100
+    target: KE_102
+    type: contains
+    note: 步态周期包含支撑相
+
+  - source: KE_100
+    target: KE_103
+    type: contains
+    note: 步态周期包含摆动相
+
+  - source: KE_104
+    target: KE_105
+    type: relates_to
+    note: 骨盆运动与髋关节运动协同
+
+  - source: KE_105
+    target: KE_106
+    type: relates_to
+    note: 髋关节运动与膝关节运动协同
+
+  - source: KE_106
+    target: KE_107
+    type: relates_to
+    note: 膝关节运动与踝关节运动协同
+
+  - source: KE_109
+    target: KE_110
+    type: prerequisite
+    note: 异常步态识别是临床应用基础
+
+  - source: KE_110
+    target: KE_111
+    type: prerequisite
+    note: 步态分析是步态训练基础
+
+  # ============================================================
+  # 跨模块关系
+  # ============================================================
+
+  - source: KE_005
+    target: KE_034
+    type: applies_to
+    note: 关节运动学应用于盂肱关节
+
+  - source: KE_005
+    target: KE_050
+    type: applies_to
+    note: 关节运动学应用于肘关节
+
+  - source: KE_005
+    target: KE_058
+    type: applies_to
+    note: 关节运动学应用于腕关节
+
+  - source: KE_005
+    target: KE_080
+    type: applies_to
+    note: 关节运动学应用于膝关节
+
+  - source: KE_005
+    target: KE_090
+    type: applies_to
+    note: 关节运动学应用于踝关节
+
+  - source: KE_007
+    target: KE_034
+    type: applies_to
+    note: 凹凸定律应用于盂肱关节
+
+  - source: KE_007
+    target: KE_050
+    type: applies_to
+    note: 凹凸定律应用于肘关节
+
+  - source: KE_007
+    target: KE_080
+    type: applies_to
+    note: 凹凸定律应用于膝关节
+
+  - source: KE_009
+    target: KE_112
+    type: relates_to
+    note: 开链/闭链与运动链概念相关
+
+  - source: KE_022
+    target: KE_036
+    type: relates_to
+    note: 臂丛神经与肩袖肌群相关
+
+  - source: KE_022
+    target: KE_054
+    type: relates_to
+    note: 臂丛神经与肘关节肌肉相关
+
+  - source: KE_022
+    target: KE_066
+    type: relates_to
+    note: 臂丛神经与腕手肌肉相关
+
+  - source: KE_027
+    target: KE_074
+    type: relates_to
+    note: 腰丛神经与髋周肌肉相关
+
+  - source: KE_028
+    target: KE_074
+    type: relates_to
+    note: 骶丛神经与髋周肌肉相关
+
+  - source: KE_028
+    target: KE_094
+    type: relates_to
+    note: 骶丛神经与踝足肌肉相关
+
+  - source: KE_029
+    target: KE_043
+    type: causes
+    note: 胸长神经损伤导致翼状肩
+
+  - source: KE_029
+    target: KE_068
+    type: causes
+    note: 正中神经损伤与腕管综合征相关
+
+  - source: KE_033
+    target: KE_037
+    type: prerequisite
+    note: 肩胛胸壁关节是肩肱节律基础
+
+  - source: KE_036
+    target: KE_042
+    type: causes
+    note: 肩袖损伤导致肩峰下撞击
+
+  - source: KE_037
+    target: KE_042
+    type: causes
+    note: 肩肱节律异常导致肩峰下撞击
+
+  - source: KE_041
+    target: KE_042
+    type: relates_to
+    note: 肩胛平面与肩峰下撞击相关
+
+  - source: KE_044
+    target: KE_042
+    type: causes
+    note: 横向稳定失效导致肩峰下撞击
+
+  - source: KE_070
+    target: KE_105
+    type: relates_to
+    note: 髋关节与步态中髋运动相关
+
+  - source: KE_074
+    target: KE_105
+    type: relates_to
+    note: 髋周肌肉与步态中髋运动相关
+
+  - source: KE_076
+    target: KE_109
+    type: causes
+    note: 臀中肌无力导致Trendelenburg步态
+
+  - source: KE_080
+    target: KE_106
+    type: relates_to
+    note: 膝关节与步态中膝运动相关
+
+  - source: KE_083
+    target: KE_106
+    type: relates_to
+    note: 螺旋归位与步态中膝运动相关
+
+  - source: KE_086
+    target: KE_106
+    type: relates_to
+    note: 膝关节肌肉与步态中膝运动相关
+
+  - source: KE_090
+    target: KE_107
+    type: relates_to
+    note: 踝关节与步态中踝运动相关
+
+  - source: KE_094
+    target: KE_107
+    type: relates_to
+    note: 踝足肌肉与步态中踝运动相关
+
+  - source: KE_094
+    target: KE_109
+    type: causes
+    note: 胫骨前肌无力导致跨栏步
+
+  - source: KE_230
+    target: KE_123
+    type: applies_to
+    note: 脊柱稳定性应用于核心训练
+
+  - source: KE_232
+    target: KE_119
+    type: applies_to
+    note: 躯干肌肉协同应用于平衡训练
+
+  - source: KE_115
+    target: KE_116
+    type: prerequisite
+    note: ROM评估是关节松动术基础
+
+  - source: KE_116
+    target: KE_007
+    type: applies_to
+    note: 关节松动术基于凹凸定律
+
+  - source: KE_117
+    target: KE_114
+    type: relates_to
+    note: 肌力训练与肌肉功能评估相关
+
+  - source: KE_118
+    target: KE_115
+    type: relates_to
+    note: 拉伸技术与ROM评估相关
+
+  - source: KE_119
+    target: KE_111
+    type: prerequisite
+    note: 平衡训练是步态训练基础
+
+  - source: KE_120
+    target: KE_111
+    type: relates_to
+    note: 功能性训练与步态训练相关
+
+  - source: KE_122
+    target: KE_075
+    type: relates_to
+    note: 姿势评估与骨盆位置相关
+
+  - source: KE_122
+    target: KE_242
+    type: relates_to
+    note: 姿势评估与生理弯曲相关
+
+  - source: KE_123
+    target: KE_230
+    type: applies_to
+    note: 核心训练应用于脊柱稳定
+
+  - source: KE_124
+    target: KE_045
+    type: applies_to
+    note: 综合应用分析肩关节功能障碍
+
+  - source: KE_124
+    target: KE_110
+    type: applies_to
+    note: 综合应用分析步态障碍

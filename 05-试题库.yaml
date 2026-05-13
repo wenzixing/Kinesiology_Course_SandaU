@@ -1,0 +1,1108 @@
+questions:
+- id: 1
+  type: 单项选择题
+  chapter: 关节运动学总论
+  question: 凹凸定律中，关节面为凸面时，滑动的方向与骨的角运动方向？
+  options:
+  - A. 相同
+  - B. 相反
+  - C. 先相同后相反
+  - D. 无确定关系
+  - E. 视关节类型而定
+  answer: B
+  difficulty: 3
+  nodes:
+  - KE_007
+- id: 2
+  type: 单项选择题
+  chapter: 关节运动学总论
+  question: 以下哪个不属于关节面运动的基本形式？
+  options:
+  - A. 滚动
+  - B. 滑动
+  - C. 旋转
+  - D. 平移
+  - E. 以上都是
+  answer: D
+  difficulty: 3
+  nodes:
+  - KE_006
+- id: 3
+  type: 单项选择题
+  chapter: 肩关节肌动学
+  question: 肩肱节律中盂肱关节与肩胛胸壁关节的运动比例是？
+  options:
+  - A. 1:1
+  - B. 2:1
+  - C. 3:1
+  - D. 4:1
+  - E. 5:1
+  answer: B
+  difficulty: 4
+  nodes:
+  - KE_037
+- id: 4
+  type: 填空题
+  chapter: 关节运动学总论
+  question: 关节面运动的基本形式包括______、______和______。
+  answer: 滚动、滑动、旋转
+  difficulty: 3
+  nodes:
+  - KE_006
+  options: []
+- id: 5
+  type: 填空题
+  chapter: 膝关节肌动学
+  question: 膝关节的锁扣机制中，完全伸膝最后______°时股骨内旋锁定关节。
+  answer: 15-20
+  difficulty: 4
+  nodes:
+  - KE_083
+  options: []
+- id: 6
+  type: 名词解释
+  chapter: 肩关节肌动学
+  question: 肩肱节律
+  answer: 肩关节外展时盂肱关节与肩胛胸壁关节协调运动的比例关系，总外展180°中盂肱关节贡献约120°，肩胛骨上回旋贡献约60°，比例约2:1。
+  difficulty: 4
+  nodes:
+  - KE_037
+  options: []
+- id: 7
+  type: 名词解释
+  chapter: 足踝肌动学
+  question: 旋前（Pronation）
+  answer: 足部的复合运动，包括距上关节背屈、距下关节外翻和跗横关节外展的综合运动，使足弓变平、足部柔韧，适应不平地面。
+  difficulty: 3
+  nodes:
+  - KE_092
+  options: []
+- id: 8
+  type: 简答题
+  chapter: 膝关节肌动学
+  question: 简述Q角的定义及其临床应用价值。
+  answer: Q角是髂前上棘与髌骨中点的连线与髌骨中点至胫骨结节连线之间的夹角。正常值男性<15°、女性<18°。Q角增大提示髌骨外侧牵拉力增加，可导致髌股关节压力增大、髌骨软化症风险升高，是评估膝关节生物力学的重要指标。
+  difficulty: 4
+  nodes:
+  - KE_084
+  options: []
+- id: 9
+  type: 综合分析题
+  chapter: 足踝肌动学
+  question: ①请简述踝关节的构成；②分析为何穿高跟鞋容易出现踝关节扭伤；③最常损伤到哪条韧带？
+  answer: ①踝关节由胫腓骨下端形成的踝穴与距骨滑车构成，属铰链关节。②穿高跟鞋时足呈跖屈位，距骨前窄部进入踝穴，导致踝关节横向不稳，内翻力矩易致外侧韧带损伤。③最常损伤距腓前韧带。
+  difficulty: 5
+  nodes:
+  - KE_090
+  - KE_091
+  options: []
+- id: 10
+  type: 单项选择题
+  chapter: 关节运动学总论
+  question: 以下姿势不符合人体标准的解剖姿势是？
+  options:
+  - A. 身体直立
+  - B. 两足并立，足尖向前
+  - C. 上肢垂于躯干两侧
+  - D. 手掌朝向后方（拇指在内侧）
+  - E. 两眼平视前方
+  answer: D
+  difficulty: 2
+  nodes:
+  - KE_001
+- id: 11
+  type: 单项选择题
+  chapter: 关节运动学总论
+  question: 屈伸运动是指？
+  options:
+  - A. 在矢状面绕额状轴运动
+  - B. 在额状面绕矢状轴运动
+  - C. 在水平面绕垂直轴运动
+  - D. 在矢状面绕垂直轴运动
+  - E. 以上都不是
+  answer: A
+  difficulty: 2
+  nodes:
+  - KE_002
+- id: 12
+  type: 单项选择题
+  chapter: 关节运动学总论
+  question: 等长收缩的特点是？
+  options:
+  - A. 固定体位和维持姿势
+  - B. 力的大小不变
+  - C. 起止点无位移
+  - D. 不做功
+  - E. 力的大小可变
+  answer: A
+  difficulty: 3
+  nodes:
+  - KE_113
+- id: 13
+  type: 单项选择题
+  chapter: 关节运动学总论
+  question: 关于关节的稳定性与灵活性的关系，正确的是？
+  options:
+  - A. 关节的稳定性与灵活性无关
+  - B. 灵活性大的关节，稳定性差
+  - C. 稳定性大的关节，灵活性差
+  - D. 稳定性差的关节，灵活性也差
+  - E. 以上都不是
+  answer: B
+  difficulty: 3
+  nodes:
+  - KE_003
+- id: 14
+  type: 单项选择题
+  chapter: 骨骼肌动学
+  question: 骨在承载负荷的情况下能抵抗其被破坏的能力是？
+  options:
+  - A. 骨的韧性
+  - B. 骨的强度
+  - C. 骨的刚性
+  - D. 骨的弹性
+  - E. 骨稳定性
+  answer: B
+  difficulty: 3
+  nodes: []
+- id: 15
+  type: 单项选择题
+  chapter: 上肢肌动学
+  question: 属于臂后肌群的是？
+  options:
+  - A. 三角肌
+  - B. 肱三头肌
+  - C. 肱二头肌
+  - D. 喙肱肌
+  - E. 肱肌
+  answer: B
+  difficulty: 2
+  nodes:
+  - KE_054
+- id: 16
+  type: 单项选择题
+  chapter: 脊柱肌动学
+  question: 腰椎间盘功能不包括？
+  options:
+  - A. 联结上下椎体
+  - B. 吸收震荡
+  - C. 承受能力
+  - D. 以上都是
+  - E. 以上都不是
+  answer: E
+  difficulty: 3
+  nodes:
+  - KE_243
+- id: 17
+  type: 单项选择题
+  chapter: 足踝肌动学
+  question: 关于足弓功能的叙述错误的是？
+  options:
+  - A. 支持负重
+  - B. 缓冲震荡
+  - C. 保护足底血管和神经免于受压
+  - D. 有利于保护内脏
+  - E. A+B+C
+  answer: D
+  difficulty: 3
+  nodes:
+  - KE_093
+- id: 18
+  type: 单项选择题
+  chapter: 髋关节肌动学
+  question: 限制髋关节内收和内旋的主要结构是？
+  options:
+  - A. 髋臼
+  - B. 关节囊
+  - C. 坐股韧带
+  - D. 骶髂韧带
+  - E. 耻骨韧带
+  answer: C
+  difficulty: 4
+  nodes:
+  - KE_072
+- id: 19
+  type: 单项选择题
+  chapter: 膝关节肌动学
+  question: 关于膝关节内侧半月板，正确的是？
+  options:
+  - A. 内侧半月板比外侧半月板小
+  - B. 内侧半月板外缘与胫侧副韧带紧密相连
+  - C. 屈曲时股骨内旋
+  - D. 内侧半月板中间厚，边缘薄
+  - E. 外侧半月板比内侧半月板厚
+  answer: B
+  difficulty: 4
+  nodes:
+  - KE_082
+- id: 20
+  type: 单项选择题
+  chapter: 上肢肌动学
+  question: 第一腕掌关节属于？
+  options:
+  - A. 鞍状关节
+  - B. 球窝关节
+  - C. 滑车关节
+  - D. 椭圆关节
+  - E. 杵臼关节
+  answer: A
+  difficulty: 3
+  nodes:
+  - KE_065
+- id: 21
+  type: 单项选择题
+  chapter: 骨骼肌动学
+  question: 与拮抗肌互为拮抗肌的是？
+  options:
+  - A. 原动肌
+  - B. 副动肌
+  - C. 固定肌
+  - D. 中和肌
+  - E. 协同肌
+  answer: A
+  difficulty: 3
+  nodes:
+  - KE_040
+- id: 22
+  type: 单项选择题
+  chapter: 肩关节肌动学
+  question: 下列对肩关节描述不正确的是？
+  options:
+  - A. 由肱骨头和关节盂构成
+  - B. 关节囊厚而且坚韧
+  - C. 可做屈伸运动
+  - D. 灵活性比坚固性大
+  - E. 肩关节囊内有肱二头肌长头腱通过
+  answer: B
+  difficulty: 3
+  nodes:
+  - KE_034
+- id: 23
+  type: 单项选择题
+  chapter: 脊柱肌动学
+  question: 关于好的姿势，错误的是？
+  options:
+  - A. 始终保持某一舒适体位
+  - B. 宜保持适度的屈伸
+  - C. 应保持最小的应力负荷
+  - D. 应保持最小的损伤负荷
+  - E. 好的姿势体现整体利益
+  answer: A
+  difficulty: 3
+  nodes:
+  - KE_122
+- id: 24
+  type: 单项选择题
+  chapter: 脊柱肌动学
+  question: 哪个不是腰段脊柱的运动？
+  options:
+  - A. 前屈
+  - B. 环转
+  - C. 后伸
+  - D. 侧屈
+  - E. 旋转
+  answer: B
+  difficulty: 3
+  nodes:
+  - KE_249
+- id: 25
+  type: 单项选择题
+  chapter: 髋关节肌动学
+  question: 颈干角的范围是？
+  options:
+  - A. 120°-145°
+  - B. 110°-140°
+  - C. 110°-125°
+  - D. 100°-140°
+  - E. 110°-150°
+  answer: A
+  difficulty: 3
+  nodes:
+  - KE_071
+- id: 26
+  type: 单项选择题
+  chapter: 髋关节肌动学
+  question: 单足站立时，股骨头承重为体重的多少倍？
+  options:
+  - A. 3倍
+  - B. 4倍
+  - C. 5倍
+  - D. 6倍
+  - E. 7倍
+  answer: B
+  difficulty: 4
+  nodes:
+  - KE_077
+- id: 27
+  type: 单项选择题
+  chapter: 足踝肌动学
+  question: 未参与踝关节组成的骨关节面是？
+  options:
+  - A. 胫骨的下关节面和内踝关节面
+  - B. 腓骨外踝关节面
+  - C. 距骨滑车的上关节面
+  - D. 跟骨上关节面
+  - E. 距骨滑车两侧关节面
+  answer: D
+  difficulty: 3
+  nodes:
+  - KE_090
+- id: 28
+  type: 单项选择题
+  chapter: 骨骼肌动学
+  question: 位于四肢的骨多为？
+  options:
+  - A. 扁骨
+  - B. 长骨
+  - C. 短骨
+  - D. 不规则骨
+  answer: B
+  difficulty: 2
+  nodes: []
+- id: 29
+  type: 单项选择题
+  chapter: 骨骼肌动学
+  question: 具有造血功能的结构是？
+  options:
+  - A. 骨松质
+  - B. 骨膜
+  - C. 红骨髓
+  - D. 黄骨髓
+  answer: C
+  difficulty: 2
+  nodes: []
+- id: 30
+  type: 单项选择题
+  chapter: 脊柱肌动学
+  question: 有横突孔的椎骨是？
+  options:
+  - A. 腰椎
+  - B. 胸椎
+  - C. 骶椎
+  - D. 颈椎
+  answer: D
+  difficulty: 2
+  nodes:
+  - KE_241
+- id: 31
+  type: 单项选择题
+  chapter: 髋关节肌动学
+  question: 髋关节的主要屈肌是？
+  options:
+  - A. 股直肌
+  - B. 髂腰肌
+  - C. 臀大肌
+  - D. 缝匠肌
+  - E. 阔筋膜张肌
+  answer: B
+  difficulty: 3
+  nodes:
+  - KE_074
+- id: 32
+  type: 单项选择题
+  chapter: 膝关节肌动学
+  question: 前交叉韧带的作用是？
+  options:
+  - A. 伸膝时最紧张，可防止胫骨前移
+  - B. 屈膝时最紧张，可防止胫骨后移
+  - C. 伸膝时最紧张，可防止胫骨后移
+  - D. 屈膝时最紧张，可防止胫骨前移
+  - E. 伸膝时最紧张，可防止胫骨侧移
+  answer: D
+  difficulty: 4
+  nodes:
+  - KE_081
+- id: 33
+  type: 单项选择题
+  chapter: 足踝肌动学
+  question: 踝关节由哪些骨构成？
+  options:
+  - A. 胫骨、腓骨、距骨
+  - B. 胫骨、腓骨、跟骨
+  - C. 胫骨、距骨
+  - D. 胫骨、跟骨
+  - E. 胫骨、跟骨、距骨
+  answer: A
+  difficulty: 2
+  nodes:
+  - KE_090
+- id: 34
+  type: 单项选择题
+  chapter: 足踝肌动学
+  question: 跗骨窦位于？
+  options:
+  - A. 胫骨粗隆
+  - B. 舟骨结节
+  - C. 第五跖骨茎突
+  - D. 外踝
+  - E. 跗骨窦
+  answer: E
+  difficulty: 3
+  nodes:
+  - KE_092
+- id: 35
+  type: 单项选择题
+  chapter: 上肢肌动学
+  question: 负责肩胛胸壁关节上抬的肌肉主要有斜方肌的上束和肩胛提肌，另外哪块肌肉对上回旋有一定作用？
+  options:
+  - A. 下部肌束，菱形肌
+  - B. 上部肌束，前锯肌
+  - C. 上部肌束，菱形肌
+  - D. 中部肌束，前锯肌
+  answer: B
+  difficulty: 4
+  nodes:
+  - KE_039
+- id: 36
+  type: 单项选择题
+  chapter: 足踝肌动学
+  question: 腓深神经支配？
+  options:
+  - A. 小腿肌前群
+  - B. 小腿肌外侧群
+  - C. 大腿前群肌
+  - D. 小腿肌后群
+  answer: A
+  difficulty: 3
+  nodes:
+  - KE_094
+- id: 37
+  type: 单项选择题
+  chapter: 骨盆肌动学
+  question: 以下肌肉不能够使骨盆前倾的是？
+  options:
+  - A. 股直肌
+  - B. 腹直肌
+  - C. 髂腰肌
+  - D. 竖脊肌
+  answer: B
+  difficulty: 4
+  nodes:
+  - KE_075
+- id: 38
+  type: 单项选择题
+  chapter: 膝关节肌动学
+  question: 以下骨不参与膝关节构成的是？
+  options:
+  - A. 股骨
+  - B. 腓骨
+  - C. 胫骨
+  - D. 髌骨
+  answer: B
+  difficulty: 2
+  nodes:
+  - KE_080
+- id: 39
+  type: 单项选择题
+  chapter: 下肢肌动学
+  question: 以下肌肉和坐骨神经无关的是？
+  options:
+  - A. 半腱肌
+  - B. 股二头肌
+  - C. 耻骨肌
+  - D. 梨状肌
+  answer: C
+  difficulty: 3
+  nodes:
+  - KE_028
+- id: 40
+  type: 填空题
+  chapter: 肩关节肌动学
+  question: 肩胛骨的主要上提肌有______、______和______。
+  answer: 斜方肌上束、肩胛提肌、菱形肌
+  difficulty: 3
+  nodes:
+  - KE_039
+  options: []
+- id: 41
+  type: 填空题
+  chapter: 膝关节肌动学
+  question: 止于"鹅足"的肌肉有______、______和______。
+  answer: 缝匠肌、股薄肌、半腱肌
+  difficulty: 3
+  nodes:
+  - KE_086
+  options: []
+- id: 42
+  type: 填空题
+  chapter: 肩关节肌动学
+  question: 广义的肩关节是由______、______和______组成。
+  answer: 盂肱关节、肩锁关节、肩胛胸壁关节
+  difficulty: 3
+  nodes:
+  - KE_030
+  options: []
+- id: 43
+  type: 填空题
+  chapter: 足踝肌动学
+  question: 踝关节的旋后运动是______、______和______的组合。
+  answer: 跖屈、内翻、内收
+  difficulty: 4
+  nodes:
+  - KE_092
+  options: []
+- id: 44
+  type: 填空题
+  chapter: 肘关节肌动学
+  question: 加固肘关节的韧带有______、______和______。
+  answer: 桡侧副韧带、尺侧副韧带、环状韧带
+  difficulty: 3
+  nodes:
+  - KE_052
+  options: []
+- id: 45
+  type: 填空题
+  chapter: 肘关节肌动学
+  question: 提携角为肘关节在冠状面上自然伸展时______和______纵轴所形成的夹角。
+  answer: 肱骨、尺骨
+  difficulty: 3
+  nodes:
+  - KE_053
+  options: []
+- id: 46
+  type: 填空题
+  chapter: 脊柱肌动学
+  question: 上颈椎连接，包含了______和______两个关节。
+  answer: 寰枕关节、寰枢关节
+  difficulty: 3
+  nodes:
+  - KE_247
+  options: []
+- id: 47
+  type: 填空题
+  chapter: 关节运动学总论
+  question: 关节面间的基本运动形式包括______、______和______。
+  answer: 滚动、滑动、旋转
+  difficulty: 3
+  nodes:
+  - KE_006
+  options: []
+- id: 48
+  type: 填空题
+  chapter: 膝关节肌动学
+  question: 膝关节伸肌中，同时跨过髋关节的是______，该肌肉的起点为______。
+  answer: 股直肌、髂前下棘
+  difficulty: 3
+  nodes:
+  - KE_086
+  options: []
+- id: 49
+  type: 填空题
+  chapter: 腕关节肌动学
+  question: 桡腕关节的关节类型是______。
+  answer: 椭圆关节
+  difficulty: 3
+  nodes:
+  - KE_058
+  options: []
+- id: 50
+  type: 填空题
+  chapter: 脊柱肌动学
+  question: 连接C1和枕骨的关节为______，该关节的运动主要发生在______平面。
+  answer: 寰枕关节、矢状面
+  difficulty: 3
+  nodes:
+  - KE_247
+  options: []
+- id: 51
+  type: 填空题
+  chapter: 膝关节肌动学
+  question: 在进行膝关节侧副韧带检查时，检查者在膝关节处施加了一个内翻应力以试图诱发症状出现，该检查是针对______韧带。
+  answer: 外侧副韧带
+  difficulty: 3
+  nodes:
+  - KE_081
+  options: []
+- id: 52
+  type: 填空题
+  chapter: 前臂肌动学
+  question: 永远将前臂拉回中立位的肌肉是______。
+  answer: 肱桡肌
+  difficulty: 3
+  nodes:
+  - KE_054
+  options: []
+- id: 53
+  type: 填空题
+  chapter: 足踝肌动学
+  question: 足部跗横关节包括______和______两个关节。
+  answer: 距舟关节、跟骰关节
+  difficulty: 3
+  nodes:
+  - KE_092
+  options: []
+- id: 54
+  type: 填空题
+  chapter: 肩关节肌动学
+  question: 肩胛骨的主要后缩肌肉有______、______和______。
+  answer: 斜方肌中束、菱形肌、前锯肌
+  difficulty: 3
+  nodes:
+  - KE_039
+  options: []
+- id: 55
+  type: 填空题
+  chapter: 肩关节肌动学
+  question: 止于"喙突"的肌肉有______、______和______。
+  answer: 胸小肌、肱二头肌短头、喙肱肌
+  difficulty: 3
+  nodes:
+  - KE_032
+  options: []
+- id: 56
+  type: 填空题
+  chapter: 膝关节肌动学
+  question: 膝关节是由______、______和______三个关节组成的复合关节。
+  answer: 胫股关节、髌股关节、胫腓近端关节
+  difficulty: 3
+  nodes:
+  - KE_080
+  options: []
+- id: 57
+  type: 填空题
+  chapter: 足踝肌动学
+  question: 踝关节的旋前运动是______、______和______的组合。
+  answer: 背屈、外翻、外展
+  difficulty: 4
+  nodes:
+  - KE_092
+  options: []
+- id: 58
+  type: 填空题
+  chapter: 膝关节肌动学
+  question: 膝关节囊内韧带有______和______。
+  answer: 前交叉韧带、后交叉韧带
+  difficulty: 3
+  nodes:
+  - KE_081
+  options: []
+- id: 59
+  type: 名词解释
+  chapter: 膝关节肌动学
+  question: Q角
+  answer: Q角是髂前上棘与髌骨中点的连线与髌骨中点至胫骨结节连线之间的夹角。正常值男性<15°、女性<18°。Q角增大提示髌骨外侧牵拉力增加，可导致髌股关节压力增大。
+  difficulty: 3
+  nodes:
+  - KE_084
+  options: []
+- id: 60
+  type: 名词解释
+  chapter: 膝关节肌动学
+  question: 半月板
+  answer: 半月板是膝关节内的纤维软骨结构，分为内侧半月板和外侧半月板，呈C形和O形。主要功能包括缓冲震荡、分散压力、增加关节稳定性、润滑关节等。
+  difficulty: 3
+  nodes:
+  - KE_082
+  options: []
+- id: 61
+  type: 简答题
+  chapter: 足踝肌动学
+  question: 简述足部骨的分部，及各部分包含的骨。
+  answer: 足部骨分为三部分：①跗骨7块，包括距骨、跟骨、舟骨、骰骨和三块楔骨；②跖骨5块，由内向外依次为第1-5跖骨；③趾骨14块，除拇趾2块外，其余各趾3块。
+  difficulty: 3
+  nodes:
+  - KE_093
+  options: []
+- id: 62
+  type: 简答题
+  chapter: 腕关节肌动学
+  question: 简述腕管的构成及走形于腕管的结构有哪些。
+  answer: 腕管由腕骨构成底和两侧壁，腕横韧带构成顶。穿行结构包括：指浅屈肌腱、指深屈肌腱、拇长屈肌腱和正中神经。
+  difficulty: 3
+  nodes:
+  - KE_062
+  options: []
+- id: 63
+  type: 简答题
+  chapter: 关节运动学总论
+  question: 简述根据形状分类，关节可分为哪几种类型，并分别列举出典型部位。
+  answer: ①球窝关节（髋关节、肩关节）；②椭圆关节（桡腕关节）；③鞍状关节（第一腕掌关节）；④屈戌关节（肘关节）；⑤车轴关节（寰枢关节）；⑥平面关节（腕骨间关节）。
+  difficulty: 3
+  nodes:
+  - KE_010
+  options: []
+- id: 64
+  type: 简答题
+  chapter: 足踝肌动学
+  question: 分条理列出和足部运动有关的外在肌和固有肌。
+  answer: 外在肌：胫骨前肌、胫骨后肌、腓骨长肌、腓骨短肌、趾长屈肌、拇长屈肌、趾长伸肌、拇长伸肌。固有肌：足底肌群（拇展肌、趾短屈肌、小趾展肌等）和足背肌群（趾短伸肌、拇短伸肌）。
+  difficulty: 4
+  nodes:
+  - KE_094
+  options: []
+- id: 65
+  type: 简答题
+  chapter: 肩关节肌动学
+  question: 分条理简述肩关节上抬动作中所需的肌肉。
+  answer: ①三角肌：主要上抬肌，前束参与屈曲，中束参与外展；②冈上肌：启动外展；③斜方肌上束：上提肩胛骨；④前锯肌：上回旋肩胛骨；⑤肩胛提肌：辅助上提。
+  difficulty: 4
+  nodes:
+  - KE_038
+  options: []
+- id: 66
+  type: 简答题
+  chapter: 脊柱肌动学
+  question: 简述椎间盘的构成和作用，并解释椎间盘凸出的发生机制。
+  answer: 椎间盘由中央的髓核和周围的纤维环构成。作用：联结椎体、缓冲震荡、允许脊柱运动。突出机制：纤维环破裂，髓核向后外侧突出，压迫神经根，引起疼痛和功能障碍。
+  difficulty: 4
+  nodes:
+  - KE_243
+  options: []
+- id: 67
+  type: 简答题
+  chapter: 关节运动学总论
+  question: 构成关节的两关节面之间多存在凹凸关系，请简述凹凸定律，并以踝关节开链运动为例说明。
+  answer: 凹凸定律：凸面在凹面上运动时，滑动方向与骨运动方向相反；凹面在凸面上运动时，滑动方向与骨运动方向相同。踝关节：胫骨在距骨上运动，胫骨关节面为凹面，背屈时胫骨向前滑动，与骨运动方向相同。
+  difficulty: 4
+  nodes:
+  - KE_007
+  - KE_095
+  options: []
+- id: 68
+  type: 简答题
+  chapter: 膝关节肌动学
+  question: 简述髌股关节压缩力的主要来源。
+  answer: 髌股关节压缩力主要来源于：①股四头肌收缩力；②膝关节屈曲角度越大，压缩力越大；③髌韧带张力。屈膝时髌骨在股骨髌面上滑行，产生压缩力。
+  difficulty: 4
+  nodes:
+  - KE_085
+  options: []
+- id: 69
+  type: 简答题
+  chapter: 骨盆肌动学
+  question: 骨盆在矢状面的位置也将对腰椎曲度及受力分布产生影响，试从肌肉失衡的角度分析，骨盆前倾的原因。
+  answer: 骨盆前倾的原因：①髂腰肌、股直肌等屈髋肌群紧张缩短；②腹肌、臀大肌、腘绳肌等伸髋肌群无力；③竖脊肌紧张。导致腰椎前凸增加，腰骶角增大。
+  difficulty: 4
+  nodes:
+  - KE_075
+  options: []
+- id: 70
+  type: 简答题
+  chapter: 足踝肌动学
+  question: 简述足内侧纵弓的构成和主要功能。
+  answer: 构成：由跟骨、距骨、舟骨、三块楔骨和第1-3跖骨构成。功能：①缓冲震荡；②保护足底血管神经；③适应不平地面；④推进行走。
+  difficulty: 3
+  nodes:
+  - KE_093
+  options: []
+- id: 71
+  type: 简答题
+  chapter: 髋关节肌动学
+  question: 分别简述股骨颈干角和前倾角的概念，并分别解释以上两个角度异常会表现出何种髋关节异常。
+  answer: 颈干角：股骨颈与股骨干的夹角，正常约125°。角度增大（髋外翻）易致髋关节脱位；角度减小（髋内翻）影响髋关节功能。前倾角：股骨颈轴线与股骨髁冠状面的夹角，正常约15°。角度增大易致髋关节内旋步态；角度减小易致外旋步态。
+  difficulty: 4
+  nodes:
+  - KE_071
+  - KE_077
+  options: []
+- id: 72
+  type: 简答题
+  chapter: 肩关节肌动学
+  question: 简述肩关节上抬肌群。
+  answer: 肩关节上抬（外展）肌群：①三角肌中束：主要外展肌；②冈上肌：启动外展；③斜方肌上束：上提肩胛骨；④前锯肌：肩胛骨上回旋；⑤肩胛提肌：辅助上提。
+  difficulty: 3
+  nodes:
+  - KE_038
+  options: []
+- id: 73
+  type: 简答题
+  chapter: 腕关节肌动学
+  question: 桡腕关节属于何种类型关节，并分别列举桡腕关节的尺偏和桡偏肌肉有哪些。
+  answer: 桡腕关节为椭圆关节。尺偏肌肉：尺侧腕屈肌、尺侧腕伸肌。桡偏肌肉：桡侧腕屈肌、桡侧腕长伸肌、桡侧腕短伸肌。
+  difficulty: 3
+  nodes:
+  - KE_058
+  - KE_066
+  options: []
+- id: 74
+  type: 简答题
+  chapter: 髋关节肌动学
+  question: 简述臀大肌的主要功能，并说明臀大肌不足时常见的代偿模式有哪些。
+  answer: 功能：髋关节伸展、外旋。代偿模式：①腘绳肌代偿，易致腘绳肌紧张；②竖脊肌代偿，易致腰痛；③髂腰肌代偿，易致骨盆前倾。
+  difficulty: 4
+  nodes:
+  - KE_074
+  options: []
+- id: 75
+  type: 简答题
+  chapter: 肩关节肌动学
+  question: 简述肩肱节律，并解释正常肩肱节律的重要意义。
+  answer: 肩肱节律：肩关节外展180°中，盂肱关节贡献约120°，肩胛胸壁关节贡献约60°，比例约2:1。意义：①增加肩关节活动范围；②减少肩峰下撞击风险；③协调肩带运动。
+  difficulty: 4
+  nodes:
+  - KE_037
+  options: []
+- id: 76
+  type: 综合分析题
+  chapter: 肩关节肌动学
+  question: 简述盂肱节律，并试图从骨关节面运动异常的角度解释肩峰下撞击症的发病机制。
+  answer: 盂肱节律：肩关节外展180°中，盂肱关节贡献约120°，肩胛胸壁关节贡献约60°，比例约2:1。肩峰下撞击机制：①肩胛骨上回旋不足，导致肱骨大结节与肩峰距离减小；②冈上肌无力，肱骨头不能有效下压；③肩袖肌群失衡，肱骨头上移；④肩峰形态异常，如钩状肩峰。
+  difficulty: 5
+  nodes:
+  - KE_037
+  - KE_042
+  options: []
+- id: 77
+  type: 综合分析题
+  chapter: 脊柱肌动学
+  question: 脊柱由椎骨连接而成，简述相邻椎骨间的前部和后部连接形式，并说明随脊柱屈、伸运动，两相邻椎骨间的受力分布变化。
+  answer: 前部连接：椎间盘、前纵韧带。后部连接：关节突关节、后纵韧带、黄韧带、棘间韧带、棘上韧带。屈曲时：前部椎间盘受压，后部韧带受牵拉。伸展时：后部关节突关节受压，前纵韧带受牵拉。
+  difficulty: 5
+  nodes:
+  - KE_243
+  - KE_246
+  options: []
+- id: 78
+  type: 综合分析题
+  chapter: 下肢肌动学
+  question: 臀中肌受何神经支配，说明其在步行中的作用及发挥作用的时期，并解释其损伤后，将发生何种异常步态及发生原因。
+  answer: 神经支配：臀上神经。步行作用：稳定骨盆，防止对侧骨盆下降。作用时期：站立相。损伤后步态：Trendelenburg步态（臀中肌步态），表现为对侧骨盆下降，躯干向患侧倾斜代偿。
+  difficulty: 5
+  nodes:
+  - KE_076
+  - KE_109
+  options: []
+- id: 79
+  type: 综合分析题
+  chapter: 下肢肌动学
+  question: 臀大肌受何神经支配，说明其在步行中的作用及发挥作用的时期，并解释其损伤后，将发生何种异常步态及发生原因。
+  answer: 神经支配：臀下神经。步行作用：髋关节伸展，控制躯干前倾。作用时期：站立相中期至末期。损伤后步态：臀大肌步态，表现为躯干后仰代偿，髋关节伸展无力，上楼梯困难。
+  difficulty: 5
+  nodes:
+  - KE_074
+  - KE_105
+  - KE_109
+  options: []
+- id: 80
+  type: 综合分析题
+  chapter: 下肢肌动学
+  question: 股四头肌受何神经支配，说明其在步行中的作用及发挥作用的时期，并解释其损伤后，异常步态的发生原因。
+  answer: 神经支配：股神经。步行作用：膝关节伸展，稳定膝关节。作用时期：站立相初期、足跟着地期。损伤后步态：股四头肌步态，表现为膝关节不稳定，患者用手按压大腿辅助伸膝，易跌倒。
+  difficulty: 5
+  nodes:
+  - KE_086
+  - KE_106
+  - KE_109
+  options: []
+- id: 81
+  type: 综合分析题
+  chapter: 神经肌动学
+  question: 画出骶丛神经的分支结构图，并分别指出臀大肌、臀小肌、胫骨前肌分别受到其中的何神经支配。
+  answer: 骶丛分支：臀上神经、臀下神经、坐骨神经（胫神经、腓总神经）、股后皮神经、阴部神经。臀大肌：臀下神经支配。臀小肌：臀上神经支配。胫骨前肌：腓深神经（腓总神经分支）支配。
+  difficulty: 5
+  nodes:
+  - KE_028
+  options: []
+- id: 82
+  type: 综合分析题
+  chapter: 神经肌动学
+  question: 画出腰丛神经的分支结构图，并分别指出耻骨肌、股四头肌分别受到其中的何神经支配。
+  answer: 腰丛分支：髂腹下神经、髂腹股沟神经、生殖股神经、股外侧皮神经、股神经、闭孔神经。耻骨肌：股神经支配。股四头肌：股神经支配。
+  difficulty: 5
+  nodes:
+  - KE_027
+  options: []
+- id: Q001
+  type: 其他
+  chapter: ''
+  question: '**选择题（共20题，每题1分，共20分）**----------- ----- ----- ----- ----- ----- -----'
+  options:
+  - A. 剪切载荷     B. 压缩载荷     C. 拉伸载荷     D. 复合载荷     E.
+  - A. 三角肌   B. 肱三头肌   C. 肱二头肌   D. 喙肱肌   E. 肱肌
+  - A. 兴奋性     B. 收缩性     C. 伸展性  D. 随意性     E. 节律性
+  - A. 骨松质     Ｂ. 骨膜     Ｃ. 红骨髓     Ｄ. 黄骨髓     Ｅ. 密质骨
+  - A. 骨的韧性     B. 骨的强度     C. 骨的刚度     D. 骨的弹性     E.
+  - A. 斜方肌    B. 前锯肌    C. 肩胛提肌    D. 背阔肌 E. 胸大肌
+  - A. 髋臼      B. 关节囊      C. 骶髂韧带      D. 耻骨韧带     E. 坐骨韧带
+  - A. 前下方     B. 上方     C. 下方     D. 后下方     E. 前上方
+  - A. 尺侧腕屈肌     B. 尺神经的深支     C. 尺动脉     D. 正中神经     E.
+  - A. 其位于手掌外侧部浅凹
+  - B. 其尺侧界为拇长屈伸肌
+  - C. 其近侧界为桡骨茎突
+  - D. 其底为手舟骨和大多角骨
+  - E. 其内有桡动脉通过
+  - A. 鞍状关节     B. 球窝关节      C. 滑车关节     D. 椭圆关节     E.
+  - A. 胫骨、腓骨、距骨           B. 胫骨、腓骨、跟骨           C.
+  - D. 胫骨、 跟骨                E. 胫骨、 跟骨、距骨
+  - A. 弓凸向上方            B. 由胫骨、腓骨及足部
+  - C. 分为纵 弓和横弓         D. 足弓坍塌叫扁平足
+  - E. 具有支撑作用
+  - A. 趾屈肌所做的功远大于背伸肌
+  - B. 趾屈肌所做的功远小于背伸肌
+  - C. 趾屈肌有对抗踝背 伸作用
+  - D. 趾屈肌有对抗足外翻的作用
+  - E. 胫骨前肌肌腱和腓骨长肌肌腱在足底形成 健环，有维持足弓的作用
+  - A. 伸膝时最紧张，可防止胫骨前移       B. 屈膝时最紧张，可防止胫骨后移
+  - C. 伸膝时最紧张，可防止胫骨后移       D. 屈膝时最紧张，可防止胫骨前移
+  - E. 伸膝时最紧张，可防止胫骨侧移
+  - A. 内侧半月板比外侧半月板小
+  - B. 内侧半月板外缘与胫侧副韧带紧密相连
+  - C. 屈曲时股骨旋内
+  - D. 内侧半月板中间厚，边缘薄
+  - E. 外侧半月板比内侧半月板厚
+  - A. 小腿肌前群     B. 小腿肌外侧裙     C. 大腿前群肌
+  - D. 小腿肌后群 E. 大腿后群肌
+  - A. 保护椎管内脊髓
+  - B. 缓冲震荡
+  - C. 承载和负重
+  - D. 保护神经
+  - E. 以上都是
+  answer: ''
+  difficulty: 3
+  nodes: []
+- id: Q002
+  type: 其他
+  chapter: ''
+  question: 关节面间的基本运动形式包括\_\_\_\_\_\_\_\_\_\_、\_\_\_\_\_\_\_\_\_\_和\_\_\_\_\_\_\_\
+  options: []
+  answer: ''
+  difficulty: 3
+  nodes: []
+- id: Q003
+  type: 其他
+  chapter: ''
+  question: 加固胸锁关节的韧带有\_\_\_\_\_\_\_\_\_\_、\_\_\_\_\_\_\_\_\_\_和\_\_\_\_\_\_\_\_\_
+  options: []
+  answer: ''
+  difficulty: 3
+  nodes: []
+- id: Q004
+  type: 其他
+  chapter: ''
+  question: 肩胛骨的上提动作是胸锁关节\_\_\_\_\_\_\_\_\_\_运动和肩锁关节\_\_\_\_\_\_\_\_\_\_运动的组合；
+  options: []
+  answer: ''
+  difficulty: 3
+  nodes: []
+- id: Q005
+  type: 其他
+  chapter: ''
+  question: 永远将前臂拉回中立位的肌肉是\_\_\_\_\_\_\_\_\_\_；
+  options: []
+  answer: ''
+  difficulty: 3
+  nodes: []
+- id: Q006
+  type: 其他
+  chapter: ''
+  question: 腰椎部分的关节突关节面呈\_\_\_\_\_\_\_\_\_\_方向，限制了腰椎的旋转运动；
+  options: []
+  answer: ''
+  difficulty: 3
+  nodes:
+  - KE_230
+  - KE_093
+- id: Q007
+  type: 其他
+  chapter: ''
+  question: 稳定寰枢关节的韧带主要有\_\_\_\_\_\_\_\_\_\_和\_\_\_\_\_\_\_\_\_\_两条；
+  options: []
+  answer: ''
+  difficulty: 3
+  nodes: []
+- id: Q008
+  type: 其他
+  chapter: ''
+  question: 踝关节内侧副韧带由\_\_\_\_\_\_\_\_\_\_、\_\_\_\_\_\_\_\_\_\_和\_\_\_\_\_\_\_\_\_\
+  options: []
+  answer: ''
+  difficulty: 3
+  nodes: []
+- id: Q009
+  type: 其他
+  chapter: ''
+  question: 踝关节的旋前运动是\_\_\_\_\_\_\_\_\_\_、\_\_\_\_\_\_\_\_\_\_和\_\_\_\_\_\_\_\_\_\
+  options: []
+  answer: ''
+  difficulty: 3
+  nodes: []
+- id: Q010
+  type: 其他
+  chapter: ''
+  question: 肩胛骨的上/下回旋运动的方向是以\_\_\_\_\_\_\_\_\_\_为参照标志；
+  options: []
+  answer: ''
+  difficulty: 3
+  nodes: []
+- id: Q011
+  type: 其他
+  chapter: ''
+  question: 膝关节由伸展至屈曲过程中，通过内旋，起到解锁功能的肌肉是\_\_\_\_\_\_\_\_\_\_。**三、****简答题（共6题，每题6分，
+  options: []
+  answer: ''
+  difficulty: 3
+  nodes: []
+- id: Q012
+  type: 其他
+  chapter: ''
+  question: 简述肘关节在矢状面内的运动及各运动的主动肌和神经支配。
+  options: []
+  answer: ''
+  difficulty: 3
+  nodes: []
+- id: Q013
+  type: 其他
+  chapter: ''
+  question: 简述肩关节外展过程中肩胛骨上回旋运动的三方面的功能；
+  options: []
+  answer: ''
+  difficulty: 3
+  nodes: []
+- id: Q014
+  type: 其他
+  chapter: ''
+  question: 何为凹凸法则，并说明膝关节分别在开链与闭链运动时，哪个骨为滑动骨，及滑动方向；
+  options: []
+  answer: ''
+  difficulty: 3
+  nodes: []
+- id: Q015
+  type: 其他
+  chapter: ''
+  question: 简述何为颈干角，颈干角过大或过小将分别导致髋关节出现何种形态变化，及会引起膝关节出现何种形态变化；
+  options: []
+  answer: ''
+  difficulty: 3
+  nodes: []
+- id: Q016
+  type: 其他
+  chapter: ''
+  question: 肩关节稳定性的维持依靠静态稳定结构（韧带）和动态稳定结构（肌肉）的协同配合，其中按关节周围肌肉的走向和作用又可分为横向稳定肌和纵向稳定肌，请
+  options: []
+  answer: ''
+  difficulty: 3
+  nodes:
+  - KE_230
+  - KE_093
+- id: Q017
+  type: 其他
+  chapter: ''
+  question: 何为Q角，此角度过大将会导致髌股关节受到何种影响；**四、综合分析题（共3题，每题8分，共24分）**
+  options: []
+  answer: ''
+  difficulty: 3
+  nodes: []
+- id: Q018
+  type: 其他
+  chapter: ''
+  question: 简述踝关节的构成，并分析为何穿高跟鞋容易出现关节扭伤，最常损伤到哪两条韧带。
+  options: []
+  answer: ''
+  difficulty: 3
+  nodes: []
+- id: Q019
+  type: 其他
+  chapter: ''
+  question: 画出臂丛神经的分支结构图，并分别指出正中神经、尺神经和桡神经所支配的肌肉；
+  options: []
+  answer: ''
+  difficulty: 3
+  nodes: []
+- id: Q020
+  type: 其他
+  chapter: ''
+  question: 臀大肌受何神经支配，说明其在步行中的作用及发挥作用的时期，并解释其损伤后，异常步态的发生原因；
+  options: []
+  answer: ''
+  difficulty: 3
+  nodes: []

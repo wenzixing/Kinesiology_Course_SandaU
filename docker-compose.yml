@@ -1,0 +1,21 @@
+version: '3.8'
+
+services:
+  knowledge-graph:
+    build: .
+    container_name: knowledge-graph
+    ports:
+      - "8501:8501"
+    volumes:
+      # 挂载数据文件目录，使本地修改能即时生效
+      - ./01-知识节点库.yaml:/app/01-知识节点库.yaml
+      - ./01-知识节点库_优化版.yaml:/app/01-知识节点库_优化版.yaml
+      - ./02-知识关系.yaml:/app/02-知识关系.yaml
+      - ./03-试题映射.yaml:/app/03-试题映射.yaml
+      - ./04-临床映射.yaml:/app/04-临床映射.yaml
+      - ./05-试题库.yaml:/app/05-试题库.yaml
+      - ./试题导入模板.md:/app/试题导入模板.md
+      - ./scripts:/app/scripts
+    restart: unless-stopped
+    environment:
+      - STREAMLIT_SERVER_HEADLESS=true

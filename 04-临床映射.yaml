@@ -1,0 +1,336 @@
+# ============================================================
+# 运动学知识图谱 — 临床映射
+# 定义临床场景与知识点的关联关系
+# ============================================================
+
+scenarios:
+  - condition: 肩峰下撞击综合征
+    type: 临床诊断
+    description: 肩关节外展时肩峰下间隙减小，导致冈上肌腱和肩峰下滑囊受压
+    nodes:
+      - KE_037
+      - KE_036
+      - KE_042
+      - KE_041
+      - KE_044
+    tips:
+      - Neer撞击征阳性提示肩峰下撞击
+      - Hawkins-Kennedy试验可进一步确认诊断
+      - 康复重点：纠正肩肱节律、强化肩袖肌群、改善肩胛骨控制
+      - 肩胛平面训练可减少撞击风险
+    assessment_methods:
+      - Neer撞击征
+      - Hawkins-Kennedy试验
+      - 疼痛弧征（60-120°）
+    treatment_principles:
+      - 改善肩胛骨运动控制
+      - 强化肩袖肌群
+      - 牵伸胸小肌和后关节囊
+      - 避免过度外展运动
+
+  - condition: 翼状肩
+    type: 临床诊断
+    description: 肩胛骨内侧缘和下角向后凸起脱离胸廓
+    nodes:
+      - KE_039
+      - KE_043
+      - KE_029
+    tips:
+      - 前锯肌无力是最常见原因
+      - 胸长神经损伤（C5-C7）可导致前锯肌麻痹
+      - 鉴别：前锯肌型（内侧缘凸起）vs斜方肌型（整个肩胛骨外移）
+      - 康复重点：前锯肌强化训练
+    assessment_methods:
+      - 推墙试验
+      - 肩胛骨位置评估
+      - 肌力测试（MMT）
+    treatment_principles:
+      - 前锯肌强化训练
+      - 肩胛骨稳定性训练
+      - 神经损伤需神经修复
+
+  - condition: 肱骨外上髁炎（网球肘）
+    type: 临床诊断
+    description: 前臂伸肌腱在肱骨外上髁附着处的慢性劳损性炎症
+    nodes:
+      - KE_056
+      - KE_054
+      - KE_052
+    tips:
+      - 抓握时腕伸肌收缩加剧疼痛
+      - Mills手法/Cozen试验可诊断
+      - 桡侧腕短伸肌是最常累及的肌肉
+      - 康复重点：离心训练+护具
+    assessment_methods:
+      - Cozen试验
+      - Mills手法
+      - 抓握力测试
+    treatment_principles:
+      - 腕伸肌离心训练
+      - 前臂护具使用
+      - 避免反复腕伸活动
+      - 物理治疗（超声波、电疗）
+
+  - condition: 腕管综合征
+    type: 临床诊断
+    description: 腕管内正中神经受卡压导致手指麻木和鱼际肌萎缩
+    nodes:
+      - KE_062
+      - KE_068
+      - KE_023
+    tips:
+      - 拇指、示指、中指麻木是典型症状
+      - 夜间症状加重是特征性表现
+      - Phalen试验和Tinel征可诊断
+      - 晚期可见鱼际肌萎缩
+    assessment_methods:
+      - Phalen试验
+      - Tinel征
+      - 神经传导速度检查
+    treatment_principles:
+      - 腕关节中立位制动
+      - 神经滑动练习
+      - 严重者需手术松解
+
+  - condition: 腰椎间盘突出症
+    type: 临床诊断
+    description: 椎间盘髓核向后外侧突出压迫神经根
+    nodes:
+      - KE_243
+      - KE_245
+      - KE_249
+    tips:
+      - L4-5和L5-S1是最常见节段
+      - 直腿抬高试验阳性提示神经根受压
+      - 脊柱屈曲时椎间孔增大可缓解症状
+      - 髓核含水量随年龄下降增加退变风险
+    assessment_methods:
+      - 直腿抬高试验
+      - 神经系统检查
+      - MRI影像学检查
+    treatment_principles:
+      - 急性期卧床休息
+      - 麦肯基疗法（伸展运动）
+      - 核心稳定性训练
+      - 严重者需手术
+
+  - condition: 下背痛
+    type: 临床诊断
+    description: 腰部疼痛，可由肌肉、韧带、椎间盘、关节等多种结构引起
+    nodes:
+      - KE_230
+      - KE_232
+      - KE_233
+      - KE_123
+    tips:
+      - 腹横肌和多裂肌激活延迟是常见问题
+      - Local系统训练优先于Global系统
+      - 核心稳定性训练是康复核心
+      - 需排除红旗征（肿瘤、感染、骨折等）
+    assessment_methods:
+      - 疼痛评估（VAS）
+      - 功能评估（ODI）
+      - 核心肌力测试
+    treatment_principles:
+      - Local系统激活训练
+      - 核心稳定性训练
+      - 姿势教育
+      - 功能性训练
+
+  - condition: Trendelenburg步态
+    type: 步态异常
+    description: 单腿支撑时对侧骨盆下降，由臀中肌无力引起
+    nodes:
+      - KE_076
+      - KE_074
+      - KE_109
+      - KE_105
+    tips:
+      - 臀中肌无力是主要原因
+      - 代偿模式：躯干向支撑侧侧倾
+      - 髋关节置换术后常见
+      - 康复重点：臀中肌强化
+    assessment_methods:
+      - Trendelenburg征
+      - 臀中肌肌力测试
+      - 步态分析
+    treatment_principles:
+      - 臀中肌强化训练
+      - 髋外展肌群训练
+      - 步态训练
+
+  - condition: 膝关节前交叉韧带损伤
+    type: 运动损伤
+    description: ACL撕裂导致膝关节前向不稳定
+    nodes:
+      - KE_081
+      - KE_083
+      - KE_086
+    tips:
+      - Lachman试验是最敏感的检查
+      - 前抽屉试验也可诊断
+      - 螺旋归位机制受影响
+      - 康复需平衡开链和闭链运动
+    assessment_methods:
+      - Lachman试验
+      - 前抽屉试验
+      - KT-1000关节测量仪
+    treatment_principles:
+      - 保守治疗或手术重建
+      - 股四头肌和腘绳肌强化
+      - 本体感觉训练
+      - 渐进性功能训练
+
+  - condition: 踝关节扭伤
+    type: 运动损伤
+    description: 踝关节韧带损伤，以外侧韧带损伤最常见
+    nodes:
+      - KE_091
+      - KE_090
+      - KE_092
+    tips:
+      - 距腓前韧带（ATFL）损伤最常见
+      - 内翻暴力是主要机制
+      - 前抽屉试验评估ATFL
+      - 康复需包括本体感觉训练
+    assessment_methods:
+      - 前抽屉试验
+      - 距骨倾斜试验
+      - Ottawa踝关节规则
+    treatment_principles:
+      - RICE原则（急性期）
+      - 韧带保护（护具）
+      - 本体感觉训练
+      - 渐进性功能训练
+
+  - condition: 扁平足
+    type: 姿势异常
+    description: 足弓塌陷，内侧纵弓降低
+    nodes:
+      - KE_093
+      - KE_094
+    tips:
+      - 胫骨后肌腱功能不全是常见原因
+      - 足印评估可诊断
+      - 可导致膝外翻和下肢力线异常
+      - 康复重点：足内在肌和胫骨后肌强化
+    assessment_methods:
+      - 足印评估
+      - 足弓高度测量
+      - 胫骨后肌肌力测试
+    treatment_principles:
+      - 足内在肌训练
+      - 胫骨后肌强化
+      - 矫形鞋垫使用
+      - 严重者需手术
+
+  - condition: 骨盆前倾
+    type: 姿势异常
+    description: 骨盆向前倾斜，腰椎前凸增大
+    nodes:
+      - KE_075
+      - KE_074
+      - KE_242
+      - KE_122
+    tips:
+      - 髂腰肌紧张和腹肌无力是常见原因
+      - 下交叉综合征的典型表现
+      - 可导致腰椎压力增加
+      - 康复重点：牵伸髂腰肌、强化腹肌
+    assessment_methods:
+      - 骨盆倾斜角测量
+      - 髂腰肌长度测试
+      - 腹肌肌力测试
+    treatment_principles:
+      - 髂腰肌牵伸
+      - 腹肌强化
+      - 臀大肌强化
+      - 姿势教育
+
+  - condition: 髌股关节疼痛综合征
+    type: 临床诊断
+    description: 髌骨与股骨滑车沟之间的疼痛
+    nodes:
+      - KE_085
+      - KE_084
+    tips:
+      - Q角增大增加髌骨外移倾向
+      - 上下楼梯时疼痛加重
+      - 髌骨研磨试验阳性
+      - 康复重点：股内侧肌强化
+    assessment_methods:
+      - 髌骨研磨试验
+      - Q角测量
+      - 髌骨轨迹评估
+    treatment_principles:
+      - 股内侧肌强化
+      - 髂胫束牵伸
+      - 髌骨贴扎
+      - 避免深蹲
+
+  - condition: 颈椎病
+    type: 临床诊断
+    description: 颈椎退行性变导致神经根或脊髓受压
+    nodes:
+      - KE_247
+      - KE_241
+      - KE_246
+    tips:
+      - 头前伸姿势加重症状
+      - 上颈椎过伸+下颈椎屈曲是典型异常
+      - 横突孔狭窄可影响椎动脉供血
+      - 康复重点：纠正头前伸姿势
+    assessment_methods:
+      - 颈椎活动度评估
+      - Spurling试验
+      - 影像学检查
+    treatment_principles:
+      - 颈椎牵引
+      - 姿势矫正
+      - 颈深屈肌训练
+      - 避免长时间低头
+
+  - condition: 足下垂
+    type: 神经损伤
+    description: 胫骨前肌无力导致踝关节背屈困难
+    nodes:
+      - KE_094
+      - KE_109
+      - KE_107
+    tips:
+      - 腓总神经损伤是常见原因
+      - 跨栏步是典型步态异常
+      - 摆动相足廓清困难
+      - 康复重点：胫骨前肌训练或踝足矫形器
+    assessment_methods:
+      - 胫骨前肌肌力测试
+      - 步态分析
+      - 神经传导检查
+    treatment_principles:
+      - 胫骨前肌强化训练
+      - 踝足矫形器（AFO）
+      - 神经修复（如适用）
+      - 步态训练
+
+  - condition: 关节活动受限
+    type: 康复问题
+    description: 关节活动度下降，可由关节囊挛缩、肌肉紧张等多种原因引起
+    nodes:
+      - KE_115
+      - KE_116
+      - KE_007
+      - KE_118
+    tips:
+      - 关节松动术基于凹凸定律
+      - 区分关节囊受限和肌肉受限
+      - 牵伸技术改善肌肉紧张
+      - Maitland分级指导松动术强度
+    assessment_methods:
+      - 关节活动度测量
+      - 关节囊模式评估
+      - 肌肉长度测试
+    treatment_principles:
+      - 关节松动术
+      - 肌肉牵伸
+      - PNF技术
+      - 渐进性功能训练

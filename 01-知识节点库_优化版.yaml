@@ -1,0 +1,1872 @@
+nodes:
+- id: KE_001
+  name: 运动学基本概念
+  module: 绪论
+  chapter: 关节运动学总论
+  type: concept
+  difficulty: 1
+  importance: 4
+  desc: 运动学（Kinesiology）是研究人体运动的科学，包括运动类型、方向和运动量的分析；临床意义：运动分析的基础框架
+  syllabus: 第1章·关节运动学总论—掌握—第1-2学时
+  textbook: Neumann Ch.1 p.3-7; 基础肌动学 Ch.1
+  courseware: 01 绪论与基础/01 关节肌动学基础.pptx
+  exercises:
+  - 选择题-绪论:解剖姿势/面/轴
+  exams:
+  - 2022A卷-选择1
+  - 2024A卷-选择5(肩胛平面)
+  clinical: 运动分析的基础框架
+- id: KE_002
+  name: 人体基本运动平面与运动轴
+  module: 绪论
+  chapter: 关节运动学总论
+  type: concept
+  difficulty: 1
+  importance: 5
+  desc: 三个基本面（矢状面/额状面/水平面）和三个运动轴（冠状轴/矢状轴/垂直轴）；临床意义：关节活动度记录与评估的基础
+  syllabus: 第1章·关节运动学总论—掌握—第1-2学时
+  textbook: Neumann Ch.1 p.5 Fig.1.4; 基础肌动学 Ch.1
+  courseware: 01 绪论与基础/01 关节肌动学基础.pptx
+  exercises:
+  - 选择题-绪论:解剖面与轴关系(多题)
+  exams:
+  - 2022A卷-选择1(肩外展运动平面)
+  clinical: 关节活动度记录与评估的基础
+- id: KE_003
+  name: 关节自由度
+  module: 绪论
+  chapter: 关节运动学总论
+  type: concept
+  difficulty: 2
+  importance: 3
+  desc: 关节在空间独立运动的可能性数量，单轴1自由度/双轴2自由度/三轴3自由度；临床相关：关节分类与运动分析
+  syllabus: 第1章·关节运动学总论—理解—第1-2学时
+  textbook: Neumann Ch.1 p.5-6
+  courseware: 01 绪论与基础/01 关节肌动学基础.pptx
+  exercises: []
+  exams: []
+  clinical: 关节分类与运动分析
+- id: KE_004
+  name: 骨骼运动学(Osteokinematics)
+  module: 绪论
+  chapter: 关节运动学总论
+  type: concept
+  difficulty: 2
+  importance: 4
+  desc: 描述一块骨相对于另一块骨的整体运动，即关节在空间中的运动；临床意义：关节活动度测量基础
+  syllabus: 第1章·关节运动学总论—掌握—第1-2学时
+  textbook: Neumann Ch.1 p.5-7; 基础肌动学 Ch.1
+  courseware: 01 绪论与基础/01 关节肌动学基础.pptx
+  exercises:
+  - 选择题-绪论:解剖轴与运动面
+  exams: []
+  clinical: 关节活动度测量基础
+- id: KE_005
+  name: 关节运动学(Arthrokinematics)
+  module: 绪论
+  chapter: 关节运动学总论
+  type: concept
+  difficulty: 3
+  importance: 5
+  desc: 描述关节面之间的实际运动（滚动、滑动、旋转）；临床意义：关节松动术理论基石
+  syllabus: 第1章·关节运动学总论—掌握—第1-2学时
+  textbook: Neumann Ch.1 p.7-11; 基础肌动学 Ch.1
+  courseware: 01 绪论与基础/01 关节肌动学基础.pptx
+  exercises:
+  - 选择题-绪论
+  - 填空题:关节面运动形式
+  exams:
+  - 2024A卷-填空1(关节面运动类型3种)
+  clinical: 关节松动术理论基石
+- id: KE_006
+  name: 关节面运动形式（滚动/滑动/旋转）
+  module: 绪论
+  chapter: 关节运动学总论
+  type: concept
+  difficulty: 3
+  importance: 5
+  desc: Roll(滚动):新关节面不断进入接触;Slide(滑动):关节面平移;Spin(旋转):骨绕自身轴旋转；临床意义：关节松动术中手法方向选择依据
+  syllabus: 第1章·关节运动学总论—掌握—第1-2学时
+  textbook: Neumann Ch.1 p.8-9 Table 1.3; 基础肌动学 Ch.1
+  courseware: 01 绪论与基础/01 关节肌动学基础.pptx
+  exercises:
+  - 填空题-绪论:三种运动形式
+  - 选择题-绪论
+  exams:
+  - 2024A卷-填空1
+  clinical: 关节松动术中手法方向选择依据
+- id: KE_007
+  name: 凹凸定律(Convex-Concave Rule)
+  module: 绪论
+  chapter: 关节运动学总论
+  type: theory
+  difficulty: 4
+  importance: 5
+  desc: 凸面运动时滑动与角运动方向相反；凹面运动时滑动与角运动方向相同。指导关节松动术操作方向；临床意义：关节松动术方向选择的核心法则
+  syllabus: 第1章·关节运动学总论—掌握/难点—第1-2学时
+  textbook: Neumann Ch.1 p.10-11; 基础肌动学 Ch.1
+  courseware: 01 绪论与基础/01 关节肌动学基础.pptx
+  exercises:
+  - 简答题-概述:凹凸定律+踝关节示例
+  - 名词解释-凹凸定律
+  - 选择题-凹凸定律应用
+  exams:
+  - 2024A卷-名解3(凹凸定律,3分)
+  clinical: 关节松动术方向选择的核心法则
+- id: KE_008
+  name: 关节闭合位与松弛位
+  module: 绪论
+  chapter: 关节运动学总论
+  type: concept
+  difficulty: 2
+  importance: 3
+  desc: '闭合位：关节面吻合最大/囊韧带最紧张；
+
+    松弛位：关节面分离/囊韧带松弛；临床相关：关节松动术治疗体位选择;关节牵引放松位'
+  syllabus: 第1章·关节运动学总论—理解—第1-2学时
+  textbook: Neumann Ch.1 p.11; 基础肌动学 Ch.1
+  courseware: 01 绪论与基础/01 关节肌动学基础.pptx
+  exercises: []
+  exams: []
+  clinical: 关节松动术治疗体位选择; 关节牵引放松位
+- id: KE_009
+  name: 开链运动与闭链运动
+  module: 绪论
+  chapter: 关节运动学总论
+  type: theory
+  difficulty: 2
+  importance: 4
+  desc: 开链:远端自由(如踢腿);闭链:远端固定(如深蹲)；两者生物力学特征不同；临床意义：前交叉韧带损伤康复中开链/闭链运动选择
+  syllabus: 第1章·关节运动学总论—掌握—第1-2学时
+  textbook: Neumann Ch.1 p.6-7 Fig.1.6; 基础肌动学 Ch.1
+  courseware: 01 绪论与基础/01 关节肌动学基础.pptx
+  exercises:
+  - 选择题-绪论:闭链运动实例(引体向上)
+  exams:
+  - 2022A卷-选择2(闭链运动)
+  clinical: 前交叉韧带损伤康复中开链/闭链运动选择
+- id: KE_010
+  name: 滑膜关节类型
+  module: 绪论
+  chapter: 关节运动学总论
+  type: concept
+  difficulty: 2
+  importance: 3
+  desc: 滑膜关节按形态分类：球窝、铰链、车轴、椭圆、鞍状、平面等；临床相关：各关节运动特征分析基础
+  syllabus: 第1章·关节运动学总论—掌握—第1-2学时
+  textbook: Neumann Ch.2 p.28-45; 基础肌动学 Ch.2
+  courseware: 01 绪论与基础/01 关节肌动学基础.pptx
+  exercises:
+  - 填空题-绪论:桡腕关节类型
+  exams: []
+  clinical: 各关节运动特征分析基础
+- id: KE_020
+  name: 周围神经系统构成
+  module: 绪论
+  chapter: 周围神经系统
+  type: concept
+  difficulty: 2
+  importance: 4
+  desc: 周围神经系统包括脑神经和脊神经；临床意义：神经损伤定位诊断基础
+  syllabus: 第2章·周围神经系统—掌握—第9-10学时
+  textbook: Neumann Appendix II; 基础肌动学 Ch.2
+  courseware: 08 周围神经/02 周围神经系统.pptx
+  exercises:
+  - 选择题-臂丛构成
+  exams:
+  - 2024A卷-选择1(臂丛C5-T1)
+  clinical: 神经损伤定位诊断基础
+- id: KE_021
+  name: 颈丛神经
+  module: 绪论
+  chapter: 周围神经系统
+  type: structure
+  difficulty: 2
+  importance: 3
+  desc: C1-C4前支构成，主要分支：枕小神经、耳大神经、颈横神经、锁骨上神经、膈神经；临床相关：膈神经损伤(C3-5)导致膈肌麻痹
+  syllabus: 第2章·周围神经系统—理解—第9-10学时
+  textbook: 基础肌动学; 临床肌动学与解剖
+  courseware: 08 周围神经/02 周围神经系统.pptx
+  exercises: []
+  exams: []
+  clinical: 膈神经损伤(C3-5)导致膈肌麻痹
+- id: KE_022
+  name: 臂丛神经构成与分支
+  module: 绪论
+  chapter: 周围神经系统
+  type: structure
+  difficulty: 4
+  importance: 5
+  desc: C5-T1前支构成，根→干→股→束→支；五大分支:肌皮/正中/尺/桡/腋神经；临床意义：臂丛损伤（下干型）表现差异
+  syllabus: 第2章·周围神经系统—掌握/重点—第9-10学时
+  textbook: Neumann Ch.5 p.148; 基础肌动学
+  courseware: 08 周围神经/02 周围神经系统.pptx
+  exercises:
+  - 综合分析题-绪论:臂丛简图
+  - 选择题-臂丛神经支配
+  exams:
+  - 2024A卷-选择1(臂丛C5-T1)
+  - 2022A卷-选择3/4(臂丛支配)
+  clinical: 臂丛损伤（下干型）表现差异
+- id: KE_023
+  name: 正中神经
+  module: 绪论
+  chapter: 周围神经系统
+  type: structure
+  difficulty: 3
+  importance: 4
+  desc: C5-T1(外侧束+内侧束)，支配前臂屈肌(除尺侧腕屈肌)和鱼际肌(除拇收肌)；临床意义：正中神经损伤→猿手/祈福手;腕管综合征
+  syllabus: 第2章·周围神经系统—掌握—第9-10学时
+  textbook: 基础肌动学; 临床肌动学与解剖
+  courseware: 08 周围神经/02 周围神经系统.pptx
+  exercises:
+  - 选择题-正中神经支配
+  exams:
+  - 2022A卷-选择4(肌皮神经vs正中神经)
+  clinical: 正中神经损伤→猿手/祈福手; 腕管综合征
+- id: KE_024
+  name: 尺神经
+  module: 绪论
+  chapter: 周围神经系统
+  type: structure
+  difficulty: 3
+  importance: 4
+  desc: C8-T1(内侧束)，支配尺侧腕屈肌、指深屈肌尺侧半和多数手内在肌；临床意义：尺神经损伤→爪形手;肘管综合征
+  syllabus: 第2章·周围神经系统—掌握—第9-10学时
+  textbook: 基础肌动学; 临床肌动学与解剖
+  courseware: 08 周围神经/02 周围神经系统.pptx
+  exercises:
+  - 选择题-尺神经支配
+  exams:
+  - 2022A卷-选择3(非臂丛支配:斜方肌)
+  clinical: 尺神经损伤→爪形手; 肘管综合征
+- id: KE_025
+  name: 桡神经
+  module: 绪论
+  chapter: 周围神经系统
+  type: structure
+  difficulty: 3
+  importance: 4
+  desc: C5-T1(后束)，支配肱三头肌、肱桡肌、所有前臂伸肌；临床意义：桡神经损伤→垂腕;周末夜麻痹
+  syllabus: 第2章·周围神经系统—掌握—第9-10学时
+  textbook: 基础肌动学; 临床肌动学与解剖
+  courseware: 08 周围神经/02 周围神经系统.pptx
+  exercises:
+  - 选择题-桡神经支配
+  exams: []
+  clinical: 桡神经损伤→垂腕; 周末夜麻痹
+- id: KE_026
+  name: 腋神经
+  module: 绪论
+  chapter: 周围神经系统
+  type: structure
+  difficulty: 2
+  importance: 3
+  desc: C5-C6(后束)，支配三角肌、小圆肌；临床相关：腋神经损伤→三角肌萎缩;肩关节术后神经损伤
+  syllabus: 第2章·周围神经系统—了解—第9-10学时
+  textbook: 基础肌动学
+  courseware: 08 周围神经/02 周围神经系统.pptx
+  exercises:
+  - 选择题-腋神经支配
+  exams:
+  - 2022A卷-选择7(腋神经损伤→翼状肩?)
+  clinical: 腋神经损伤→三角肌萎缩; 肩关节术后神经损伤
+- id: KE_027
+  name: 腰丛神经构成与分支
+  module: 绪论
+  chapter: 周围神经系统
+  type: structure
+  difficulty: 4
+  importance: 4
+  desc: T12-L4前支构成，主要分支：髂腹下/髂腹股沟/生殖股/股外侧皮/股神经/闭孔神经；临床意义：腰椎间盘突出症神经定位
+  syllabus: 第2章·周围神经系统—掌握—第9-10学时
+  textbook: 基础肌动学
+  courseware: 08 周围神经/02 周围神经系统.pptx
+  exercises:
+  - 综合分析题-绪论:腰丛简图
+  - 选择题-股神经支配
+  exams:
+  - 2024A卷-选择2(股神经→股四头肌)
+  clinical: 腰椎间盘突出症神经定位
+- id: KE_028
+  name: 骶丛神经构成与分支
+  module: 绪论
+  chapter: 周围神经系统
+  type: structure
+  difficulty: 4
+  importance: 4
+  desc: L4-S4前支构成，主要分支：臀上/臀下/坐骨/阴部/股后皮神经；临床意义：坐骨神经痛;梨状肌综合征
+  syllabus: 第2章·周围神经系统—掌握—第9-10学时
+  textbook: 基础肌动学
+  courseware: 08 周围神经/02 周围神经系统.pptx
+  exercises:
+  - 综合分析题-绪论:骶丛简图
+  exams: []
+  clinical: 坐骨神经痛; 梨状肌综合征
+- id: KE_029
+  name: 典型周围神经损伤表现
+  module: 绪论
+  chapter: 周围神经系统
+  type: clinical
+  difficulty: 3
+  importance: 4
+  desc: 正中神经→猿手/祈福手;尺神经→爪形手;桡神经→垂腕;腋神经→三角肌萎缩;胸长神经→翼状肩；临床意义：周围神经损伤的临床识别;康复评估
+  syllabus: 第2章·周围神经系统—了解—第9-10学时
+  textbook: 基础肌动学; 临床肌动学与解剖
+  courseware: 08 周围神经/02 周围神经系统.pptx; 03 肘腕手/爪形手视频
+  exercises:
+  - 选择题-神经损伤特征
+  exams:
+  - 2022A卷-选择7(翼状肩→胸长神经)
+  clinical: 周围神经损伤的临床识别; 康复评估
+- id: KE_030
+  name: 广义肩关节构成
+  module: 上肢
+  chapter: 肩关节肌动学
+  type: concept
+  difficulty: 2
+  importance: 5
+  desc: 广义肩关节(ShoulderComplex)由四个关节构成：胸锁关节、肩锁关节、肩胛胸壁关节、盂肱关节；临床意义：肩关节功能障碍评估需逐一排查四个关节
+  syllabus: 第3章·肩关节肌动学—掌握/重点—第1-2学时(理论)
+  textbook: Neumann Ch.5 p.109-112; 基础肌动学 Ch.5
+  courseware: 02 肩关节/肩关节肌动学.pptx
+  exercises:
+  - 选择题-肩关节:广义肩关节构成
+  exams:
+  - 2022A卷-选择(肩关节构成)
+  - 2024A卷-相关选择题
+  clinical: 肩关节功能障碍评估需逐一排查四个关节
+- id: KE_031
+  name: 胸锁关节
+  module: 上肢
+  chapter: 肩关节肌动学
+  type: structure
+  difficulty: 3
+  importance: 4
+  desc: 胸锁关节是鞍状关节(部分文献称双平面滑膜关节)，连接锁骨胸骨端与胸骨柄；主要稳定结构为胸锁韧带、肋锁韧带、锁间韧带；运动包括上提/下压、前突/后缩、旋转；临床意义：胸锁关节脱位(少见但严重)；锁骨骨折影响肩带力学
+  syllabus: 第3章·肩关节肌动学—理解—第1-2学时
+  textbook: Neumann Ch.5 p.110-119 Fig.5.6-5.12
+  courseware: 02 肩关节/肩关节肌动学.pptx
+  exercises:
+  - 选择题-胸锁关节类型
+  - 简答题-胸锁关节稳定结构
+  exams: []
+  clinical: 胸锁关节脱位(少见但严重)；锁骨骨折影响肩带力学
+- id: KE_032
+  name: 肩锁关节
+  module: 上肢
+  chapter: 肩关节肌动学
+  type: structure
+  difficulty: 3
+  importance: 4
+  desc: 肩锁关节为平面滑膜关节，连接锁骨肩峰端与肩峰内侧缘；稳定结构包括肩锁韧带（后）、喙锁韧带(锥状韧带+斜方韧带)；运动为锁骨相对于肩胛骨的旋转；临床意义：肩锁关节脱位（喙锁韧带损伤分级）；肩峰骨折
+  syllabus: 第3章·肩关节肌动学—理解—第1-2学时
+  textbook: Neumann Ch.5 p.119-123; 基础肌动学 Ch.5
+  courseware: 02 肩关节/肩关节肌动学.pptx
+  exercises:
+  - 选择题-肩锁关节类型
+  - 简答题-喙锁韧带功能
+  exams: []
+  clinical: 肩锁关节脱位（喙锁韧带损伤分级）；肩峰骨折
+- id: KE_033
+  name: 肩胛胸壁关节
+  module: 上肢
+  chapter: 肩关节肌动学
+  type: structure
+  difficulty: 3
+  importance: 4
+  desc: 肩胛胸壁关节为功能性关节(非解剖关节)，肩胛骨在胸廓后表面滑动；运动包括上提/下压、前突/后缩、上回旋/下回旋；肩胛骨运动是肩关节功能的基础；临床意义：肩胛骨运动障碍(scapulardyskinesis)与肩峰下撞击密切相关
+  syllabus: 第3章·肩关节肌动学—掌握—第1-2学时
+  textbook: Neumann Ch.5 p.123-133; 基础肌动学 Ch.5
+  courseware: 02 肩关节/肩关节肌动学.pptx
+  exercises:
+  - 选择题-肩胛骨运动
+  - 简答题-肩胛骨运动类型
+  exams: []
+  clinical: 肩胛骨运动障碍(scapular dyskinesis)与肩峰下撞击密切相关
+- id: KE_034
+  name: 盂肱关节
+  module: 上肢
+  chapter: 肩关节肌动学
+  type: structure
+  difficulty: 2
+  importance: 5
+  desc: 盂肱关节为球窝关节(3自由度)，肱骨头与肩胛骨盂窝构成；关节盂唇增加盂窝深度约50%；关节面面积匹配度低(1:3)，决定其活动度大而稳定性差；临床意义：盂肱关节不稳(前脱位最常见)；Bankart损伤(盂唇撕裂)
+  syllabus: 第3章·肩关节肌动学—掌握—第1-2学时
+  textbook: Neumann Ch.5 p.109-112, 133-136; 基础肌动学 Ch.5
+  courseware: 02 肩关节/肩关节肌动学.pptx
+  exercises:
+  - 选择题-盂肱关节类型
+  - 简答题-关节盂唇功能
+  exams:
+  - 2024A卷-相关选择题
+  - 2022A卷-相关选择题
+  clinical: 盂肱关节不稳(前脱位最常见)；Bankart损伤(盂唇撕裂)
+- id: KE_035
+  name: 盂肱关节静态稳定结构
+  module: 上肢
+  chapter: 肩关节肌动学
+  type: structure
+  difficulty: 4
+  importance: 5
+  desc: 静态稳定结构包括：盂肱上韧带(盂肱上韧带)、盂肱中韧带(盂肱中韧带)、盂肱下韧带(盂肱下韧带)、喙肱韧带、盂唇；关节内负压也提供稳定作用；韧带在不同运动角度交替紧张；临床意义：盂肱下韧带是前方稳定主力(外展外旋位)；Bankart损伤累及盂肱下韧带-盂唇复合体
+  syllabus: 第3章·肩关节肌动学—掌握/重点—第1-2学时
+  textbook: Neumann Ch.5 p.133-140; 基础肌动学 Ch.5
+  courseware: 02 肩关节/肩关节肌动学.pptx
+  exercises:
+  - 简答题-盂肱韧带功能
+  - 选择题-盂肱韧带紧张位
+  exams:
+  - 2024A卷-填空(关节稳定)
+  clinical: 盂肱下韧带是前方稳定主力(外展外旋位)；Bankart损伤累及盂肱下韧带-盂唇复合体
+- id: KE_036
+  name: 肩袖肌群
+  module: 上肢
+  chapter: 肩关节肌动学
+  type: structure
+  difficulty: 4
+  importance: 5
+  desc: 肩袖(肩袖四肌):冈上肌(Supraspinatus)、冈下肌(Infraspinatus)、小圆肌(Teresminor)、肩胛下肌(Subscapularis)；动态稳定盂肱关节，将肱骨头压向盂窝；临床意义：肩袖撕裂（外伤性）；冈上肌肌腱炎是肩峰下撞击最常见病因
+  syllabus: 第3章·肩关节肌动学—掌握/重点—第1-2学时
+  textbook: Neumann Ch.5 p.140-149; 基础肌动学 Ch.5
+  courseware: 02 肩关节/肩关节肌动学.pptx
+  exercises:
+  - 简答题-肩袖肌群组成与功能
+  - 名词解释-肩袖
+  exams:
+  - 2024A卷-选择3(冈上肌外展启动)
+  - 2024A卷-填空2(外旋肩袖)
+  - 2022A卷-简答(肩袖肌群)
+  clinical: 肩袖撕裂（外伤性）；冈上肌肌腱炎是肩峰下撞击最常见病因
+- id: KE_037
+  name: 肩肱节律
+  module: 上肢
+  chapter: 肩关节肌动学
+  type: theory
+  difficulty: 4
+  importance: 5
+  desc: 肩关节外展时盂肱关节与肩胛胸壁关节的协调运动比例为2:1(盂肱2度:肩胛1度)；总外展180度中盂肱约120度、肩胛骨上回旋约60度；临床意义：肩肱节律异常→肩峰下间隙减小→肩峰下撞击综合征；冻结肩患者肩肱节律明显改变
+  syllabus: 第3章·肩关节肌动学—掌握/重点/难点—第3-4学时
+  textbook: Neumann Ch.5 p.160-168; 基础肌动学 Ch.5
+  courseware: 02 肩关节/肩关节肌动学.pptx
+  exercises:
+  - 名词解释-肩肱节律
+  - 简答题-肩肱节律定义与比例
+  - 综合分析-盂肱节律与肩峰下撞击
+  exams:
+  - 2024A卷-名解(肩肱节律)
+  - 2022A卷-简答(肩肱节律)
+  clinical: 肩肱节律异常→肩峰下间隙减小→肩峰下撞击综合征；冻结肩患者肩肱节律明显改变
+- id: KE_038
+  name: 肩关节上抬动作三阶段
+  module: 上肢
+  chapter: 肩关节肌动学
+  type: theory
+  difficulty: 3
+  importance: 4
+  desc: 肩关节上抬分三阶段：0-30度以盂肱关节为主(冈上肌启动)，30-90度肩胛骨上回旋参与(三角肌为主)，90-180度腰椎伸展躯干参与（前锯肌）；临床意义：冈上肌损伤→0-30度外展无力(外展启动困难)；三角肌损伤→30度以后上抬困难
+  syllabus: 第3章·肩关节肌动学—掌握—第3-4学时
+  textbook: Neumann Ch.5 p.160-172; 基础肌动学 Ch.5
+  courseware: 02 肩关节/肩关节肌动学.pptx
+  exercises:
+  - 简答题-肩关节上抬动作(3阶段)
+  - 选择题-各阶段主动肌
+  exams:
+  - 2024A卷-简答(肩关节上抬三阶段)
+  - 2022A卷-简答(上抬三阶段)
+  clinical: 冈上肌损伤→0-30度外展无力(外展启动困难)；三角肌损伤→30度以后上抬困难
+- id: KE_039
+  name: 肩带控制肌（肩胛骨稳定肌群）
+  module: 上肢
+  chapter: 肩关节肌动学
+  type: concept
+  difficulty: 4
+  importance: 4
+  desc: 肩胛骨稳定肌：前锯肌(前突+上回旋)、斜方肌（下束协同）、菱形肌(后缩+下回旋)、肩胛提肌(上提+下回旋)；临床意义：胸长神经损伤→前锯肌麻痹→翼状肩；斜方肌瘫痪→肩胛骨下垂/外旋
+  syllabus: 第3章·肩关节肌动学—掌握/难点—第3-4学时
+  textbook: Neumann Ch.5 p.149-160; 基础肌动学 Ch.5
+  courseware: 02 肩关节/肩关节肌动学.pptx
+  exercises:
+  - 简答题-肩带控制肌
+  - 选择题-前锯肌/斜方肌功能
+  exams:
+  - 2024A卷-选择4(前锯肌翼状肩)
+  - 2022A卷-相关选择题
+  clinical: 胸长神经损伤→前锯肌麻痹→翼状肩；斜方肌瘫痪→肩胛骨下垂/外旋
+- id: KE_040
+  name: 肩关节运动肌肉协同分析
+  module: 上肢
+  chapter: 肩关节肌动学
+  type: theory
+  difficulty: 5
+  importance: 4
+  desc: 肩关节外展的原动肌(三角肌中部+冈上肌)、拮抗肌（大圆肌）、固定肌(肩胛骨稳定肌群)、中和肌（肩胛下肌抑制外展中不必要的旋转）；临床意义：肩关节康复训练需要平衡各肌群力量；肩袖训练强化中和肌功能
+  syllabus: 第3章·肩关节肌动学—掌握/难点—第3-4学时
+  textbook: Neumann Ch.5 p.168-180; 基础肌动学 Ch.5
+  courseware: 02 肩关节/肩关节肌动学.pptx
+  exercises:
+  - 简答题-肩外展原动肌/拮抗肌/固定肌/中和肌
+  - 综合分析-肩关节运动肌肉分析
+  exams:
+  - 2024A卷-简答(肩外展肌肉协同)
+  - 2022A卷-简答(肩外展肌肉协同)
+  clinical: 肩关节康复训练需要平衡各肌群力量；肩袖训练强化中和肌功能
+- id: KE_041
+  name: 肩胛平面
+  module: 上肢
+  chapter: 肩关节肌动学
+  type: concept
+  difficulty: 2
+  importance: 4
+  desc: 肩胛平面(ScapularPlane)是肩胛骨自然位置所在的平面，相对额状面前倾约30-45度；临床意义：肩关节训练/检查时在肩胛平面进行可减少撞击风险
+  syllabus: 第3章·肩关节肌动学—理解—第1-2学时
+  textbook: Neumann Ch.5 p.160; 基础肌动学 Ch.5
+  courseware: 02 肩关节/肩关节肌动学.pptx
+  exercises:
+  - 选择题-肩胛平面角度(30-45°)
+  exams:
+  - 2024A卷-选择5(肩胛平面)
+  clinical: 肩关节训练/检查时在肩胛平面进行可减少撞击风险
+- id: KE_042
+  name: 肩峰下撞击综合征
+  module: 上肢
+  chapter: 肩关节肌动学
+  type: clinical
+  difficulty: 4
+  importance: 5
+  desc: 肩峰下落结构与肱骨头之间间隙减小，导致冈上肌腱/肩峰下滑囊在肩峰前下缘摩擦挤压；临床意义：Neer撞击征/Hawkins-Kennedy试验；康复重点：纠正肩肱节律+强化肩袖+改善肩胛骨控制
+  syllabus: 第3章·肩关节肌动学—掌握—第3-4学时(临床联系)
+  textbook: Neumann Ch.5 p.180-185; 基础肌动学 Ch.5
+  courseware: 02 肩关节/肩关节肌动学.pptx
+  exercises:
+  - 综合分析题-盂肱节律与肩峰下撞击
+  - 选择题-肩峰下撞击相关因素
+  exams:
+  - 2024A卷-综合分析(盂肱节律与肩峰下撞击)
+  clinical: Neer撞击征/Hawkins-Kennedy试验；康复重点：纠正肩肱节律+强化肩袖+改善肩胛骨控制
+- id: KE_043
+  name: 翼状肩
+  module: 上肢
+  chapter: 肩关节肌动学
+  type: clinical
+  difficulty: 3
+  importance: 4
+  desc: 翼状肩(WingingScapula)：肩胛骨内侧缘和下角向后凸起脱离胸廓，最常见原因为前锯肌无力(胸长神经损伤)；临床意义：胸长神经损伤(C5-C7)致病；鉴别翼状肩：前锯肌型(内侧缘凸起)vs斜方肌型(整个肩胛骨外移)
+  syllabus: 第3章·肩关节肌动学—掌握(临床联系)—实训课
+  textbook: Neumann Ch.5 p.186; 基础肌动学 Ch.5
+  courseware: 02 肩关节/肩关节肌动学.pptx; 肩关节实训课.key
+  exercises:
+  - 选择题-翼状肩与前锯肌
+  - 名词解释-翼状肩
+  exams:
+  - 2024A卷-选择4(前锯肌翼状肩)
+  - 2022A卷-选择7(翼状肩→胸长神经)
+  clinical: 胸长神经损伤(C5-C7)致病；鉴别翼状肩：前锯肌型(内侧缘凸起)vs斜方肌型(整个肩胛骨外移)
+- id: KE_044
+  name: 肩关节稳定性纵向与横向稳定机制
+  module: 上肢
+  chapter: 肩关节肌动学
+  type: theory
+  difficulty: 4
+  importance: 4
+  desc: 横向稳定肌(水平方向稳定肱骨头)：肩袖肌群（肩胛下肌）；纵向稳定肌(垂直方向稳定肱骨头)：三角肌、肱二头肌长头；两者协同维持盂肱关节稳定；临床意义：肩袖损伤→横向稳定失效→肱骨头上移→肩峰下间隙减小→继发性撞击
+  syllabus: 第3章·肩关节肌动学—掌握/难点—第3-4学时
+  textbook: Neumann Ch.5 p.140-149; 基础肌动学 Ch.5
+  courseware: 02 肩关节/肩关节肌动学.pptx
+  exercises:
+  - 简答题-肩关节稳定性(横向/纵向稳定肌)
+  exams:
+  - 2024A卷-简答(肩关节横向/纵向稳定肌)
+  clinical: 肩袖损伤→横向稳定失效→肱骨头上移→肩峰下间隙减小→继发性撞击
+- id: KE_045
+  name: 肩关节功能障碍综合分析
+  module: 上肢
+  chapter: 肩关节肌动学
+  type: synthesis
+  difficulty: 5
+  importance: 4
+  desc: 常见肩关节功能障碍：冻结肩(关节囊粘连)、肩袖撕裂、肩峰下撞击、盂肱不稳、肩胛骨运动障碍；临床意义：临床推理：功能障碍→结构受损→康复干预靶点
+  syllabus: 第3章·肩关节肌动学—综合应用—第3-4学时+实训
+  textbook: Neumann Ch.5 p.180-196; 基础肌动学 Ch.5
+  courseware: 02 肩关节/肩关节肌动学.pptx; 肩关节实训课.key
+  exercises:
+  - 综合分析题-肩关节功能障碍分析
+  exams:
+  - 2024A卷-综合分析(肩关节)
+  clinical: 临床推理：功能障碍→结构受损→康复干预靶点
+- id: KE_050
+  name: 肘关节构成
+  module: 上肢
+  chapter: 肘关节肌动学
+  type: structure
+  difficulty: 2
+  importance: 5
+  desc: 肘关节由三个关节组成于一个关节囊内：肱尺关节(铰链关节，主要屈伸)、肱桡关节(球窝关节，屈伸+旋转)、桡尺近侧关节(车轴关节，前臂旋转)；临床意义：肘关节脱位(后脱位最常见，累及肱尺关节)；孟氏骨折(桡骨头脱位+尺骨骨折)
+  syllabus: 第4章·肘关节肌动学—掌握—第1-2学时
+  textbook: Neumann Ch.6 p.197-202; 基础肌动学 Ch.6
+  courseware: 03 肘、腕、手/肘关节运动学.pptx
+  exercises:
+  - 选择题-肘关节构成(肱尺/肱桡/桡尺近侧)
+  exams:
+  - 2022A卷-选择8(肘关节构成)
+  clinical: 肘关节脱位(后脱位最常见，累及肱尺关节)；孟氏骨折(桡骨头脱位+尺骨骨折)
+- id: KE_051
+  name: 肘关节骨形态与关节面
+  module: 上肢
+  chapter: 肘关节肌动学
+  type: structure
+  difficulty: 2
+  importance: 3
+  desc: 肱骨远端：滑车(与尺骨滑车切迹构成肱尺关节)、肱骨小头(与桡骨头构成肱桡关节)；尺骨近端：鹰嘴/冠突/滑车切迹；桡骨头：盘状凹面；临床相关：鹰嘴骨折(后方直接暴力)；桡骨头骨折(轴向载荷)
+  syllabus: 第4章·肘关节肌动学—理解—第1-2学时
+  textbook: Neumann Ch.6 p.197-205; 基础肌动学 Ch.6
+  courseware: 03 肘、腕、手/肘关节运动学.pptx
+  exercises:
+  - 填空题-肘关节骨性结构
+  exams: []
+  clinical: 鹰嘴骨折(后方直接暴力)；桡骨头骨折(轴向载荷)
+- id: KE_052
+  name: 肘关节韧带
+  module: 上肢
+  chapter: 肘关节肌动学
+  type: structure
+  difficulty: 3
+  importance: 5
+  desc: 内侧副韧带（尺侧副韧带）:前束/后束/斜束，外翻稳定主力；外侧副韧带（桡侧副韧带）:外翻稳定辅助；环状韧带(Annularligament):环绕桡骨头，维持桡尺近侧关节稳定；临床意义：内侧副韧带损伤(投掷运动员)→外翻不稳定；环状韧带松弛→桡骨头半脱位(牵拉肘,1-4岁儿童)
+  syllabus: 第4章·肘关节肌动学—掌握/重点—第1-2学时
+  textbook: Neumann Ch.6 p.210-218; 基础肌动学 Ch.6
+  courseware: 03 肘、腕、手/肘关节运动学.pptx
+  exercises:
+  - 简答题-肘关节韧带及功能
+  - 选择题-肘关节韧带
+  exams:
+  - 2024A卷-选择6(肱二头肌旋后)
+  - 2022A卷-选择(肘关节韧带)
+  clinical: 内侧副韧带损伤(投掷运动员)→外翻不稳定；环状韧带松弛→桡骨头半脱位(牵拉肘, 1-4岁儿童)
+- id: KE_053
+  name: 提携角
+  module: 上肢
+  chapter: 肘关节肌动学
+  type: concept
+  difficulty: 2
+  importance: 4
+  desc: 提携角(CarryingAngle):肘关节完全伸直时前臂长轴与上臂长轴之间的外翻夹角，男性约10-15度、女性约15-20度；临床意义：提携角异常增大（cubitusvalgus）→尺神经压迫；异常减小（cubitusvarus）→创伤后畸形
+  syllabus: 第4章·肘关节肌动学—掌握/重点—第1-2学时
+  textbook: Neumann Ch.6 p.205-207; 基础肌动学 Ch.6
+  courseware: 03 肘、腕、手/肘关节运动学.pptx
+  exercises:
+  - 名词解释-提携角
+  - 选择题-提携角角度
+  exams:
+  - 2022A卷-相关选择题
+  clinical: 提携角异常增大（ cubitus valgus）→尺神经压迫；异常减小（ cubitus varus）→创伤后畸形
+- id: KE_054
+  name: 肘关节肌肉协同与运动分析
+  module: 上肢
+  chapter: 肘关节肌动学
+  type: theory
+  difficulty: 4
+  importance: 4
+  desc: 屈肘原动肌：肱肌(主要)、肱二头肌(旋后位加强)、肱桡肌；伸肘原动肌：肱三头肌(主要)、肘肌；前臂旋后：肱二头肌(主要)、旋后肌；前臂旋前：旋前圆肌、旋前方肌；临床意义：肱二头肌腱断裂→屈肘力及旋后力下降；肱三头肌腱断裂→伸肘力下降
+  syllabus: 第4章·肘关节肌动学—掌握/难点—第1-2学时
+  textbook: Neumann Ch.6 p.218-232; 基础肌动学 Ch.6
+  courseware: 03 肘、腕、手/肘关节运动学.pptx
+  exercises:
+  - 简答题-肘关节运动+主动肌+神经支配
+  - 选择题-肘关节肌肉
+  exams:
+  - 2024A卷-选择6(肱二头肌旋后)
+  - 2022A卷-选择9(上臂后群=肱三头肌)
+  clinical: 肱二头肌腱断裂→屈肘力及旋后力下降；肱三头肌腱断裂→伸肘力下降
+- id: KE_055
+  name: 前臂骨间膜
+  module: 上肢
+  chapter: 肘关节肌动学
+  type: structure
+  difficulty: 3
+  importance: 3
+  desc: 前臂骨间膜(InterosseousMembrane)是连接桡骨和尺骨之间的纤维膜，纤维走行方向为桡骨(近端)→尺骨(远端)(斜向下内)；传递轴向载荷(桡骨→尺骨→肱骨)；临床相关：骨间膜撕裂→Essex-Lopresti损伤(桡骨头骨折+骨间膜撕裂+下尺桡关节脱位)
+  syllabus: 第4章·肘关节肌动学—理解—第1-2学时
+  textbook: Neumann Ch.6 p.207-210; 基础肌动学 Ch.6
+  courseware: 03 肘、腕、手/肘关节运动学.pptx
+  exercises:
+  - 选择题-前臂骨间膜纤维走行
+  - 填空题-骨间膜功能
+  exams:
+  - 2024A卷-选择7(骨间膜)
+  clinical: 骨间膜撕裂→Essex-Lopresti损伤(桡骨头骨折+骨间膜撕裂+下尺桡关节脱位)
+- id: KE_056
+  name: 肱骨外上髁炎(网球肘)
+  module: 上肢
+  chapter: 肘关节肌动学
+  type: clinical
+  difficulty: 3
+  importance: 4
+  desc: 肱骨外上髁炎（TennisElbow）：前臂伸肌腱在肱骨外上髁附着处的慢性劳损性炎症；临床意义：抓握时腕伸肌收缩加剧疼痛→抓握力量下降(2024A卷试题)；Mills手法/Cozen试验诊断；康复：离心训练+护具
+  syllabus: 第4章·肘关节肌动学—临床联系—第1-2学时
+  textbook: Neumann Ch.6 p.232-234; 临床肌动学与解剖
+  courseware: 03 肘、腕、手/肘关节运动学.pptx
+  exercises:
+  - 综合分析-网球肘生物力学
+  - 简答题-肱骨外上髁炎抓握力量下降分析
+  exams:
+  - 2024A卷-简答1(肱骨外上髁炎抓握力量下降分析)
+  clinical: 抓握时腕伸肌收缩加剧疼痛→抓握力量下降(2024A卷试题)；Mills手法/Cozen试验诊断；康复：离心训练+护具
+- id: KE_057
+  name: 肱骨内上髁炎(高尔夫球肘)
+  module: 上肢
+  chapter: 肘关节肌动学
+  type: clinical
+  difficulty: 3
+  importance: 3
+  desc: 肱骨内上髁炎（Golfer'sElbow）：前臂屈肌腱在肱骨内上髁附着处的慢性劳损性炎症；临床意义：屈腕抗阻试验阳性；康复：离心训练+物理治疗
+  syllabus: 第4章·肘关节肌动学—了解—第1-2学时(临床联系)
+  textbook: Neumann Ch.6 p.234-235; 临床肌动学与解剖
+  courseware: 03 肘、腕、手/肘关节运动学.pptx
+  exercises:
+  - 实践题-高尔夫球肘生物力学
+  exams: []
+  clinical: 屈腕抗阻试验阳性；康复：离心训练+物理治疗
+- id: KE_058
+  name: 腕关节构成
+  module: 上肢
+  chapter: 腕关节和手肌动学
+  type: structure
+  difficulty: 2
+  importance: 4
+  desc: 腕关节由桡腕关节（三角骨）、腕横关节(近远排腕骨间)和腕骨间关节构成；临床意义：腕关节损伤评估中的关节构成分析
+  syllabus: 第5章·腕关节和手肌动学—掌握—第15-16学时
+  textbook: Neumann Ch.7 p.191-195; 基础肌动学 Ch.7
+  courseware: 03 肘、腕、手/腕关节和手运动学.pptx
+  exercises:
+  - 选择题-腕:桡腕关节构成骨
+  exams: []
+  clinical: 腕关节损伤评估中的关节构成分析
+- id: KE_059
+  name: 腕骨解剖特征
+  module: 上肢
+  chapter: 腕关节和手肌动学
+  type: structure
+  difficulty: 3
+  importance: 4
+  desc: 8块腕骨排成近远两排：近排(舟骨、月骨、三角骨、豌豆骨)，远排(大多角骨、小多角骨、头状骨、钩骨)；重点：舟骨(最易骨折)、月骨(易脱位)、大多角骨(拇指鞍状关节)；临床意义：舟骨骨折(腕舟骨腰部位血供差→缺血坏死)；月骨脱位→正中神经压迫
+  syllabus: 第5章·腕关节和手肌动学—掌握—第15-16学时
+  textbook: Neumann Ch.7 p.192-194 Fig.7.2; 基础肌动学 Ch.7
+  courseware: 03 肘、腕、手/腕关节和手运动学.pptx
+  exercises:
+  - 选择题-腕:舟骨血供/月骨脱位
+  exams: []
+  clinical: 舟骨骨折(腕舟骨腰部位血供差→缺血坏死)；月骨脱位→正中神经压迫
+- id: KE_060
+  name: 桡腕关节运动特征
+  module: 上肢
+  chapter: 腕关节和手肌动学
+  type: theory
+  difficulty: 4
+  importance: 4
+  desc: 桡腕关节为椭圆关节(2自由度)：屈/伸、尺偏/桡偏；屈伸范围约110度-130度(屈60-80度+伸60-70度)，尺偏30-40度>桡偏15-20度；三角纤维软骨复合体在尺侧稳定和负荷传递中起关键作用；临床意义：桡骨远端骨折(Colles)后腕关节活动度评估；三角纤维软骨复合体损伤与腕尺侧痛
+  syllabus: 第5章·腕关节和手肌动学—掌握/难点—第15-16学时
+  textbook: Neumann Ch.7 p.195-204; 基础肌动学 Ch.7
+  courseware: 03 肘、腕、手/腕关节和手运动学.pptx
+  exercises:
+  - 选择题-腕:桡偏/尺偏范围差异
+  - 选择题-TFCC功能
+  exams:
+  - 2024A卷-选择9(TFCC功能)
+  clinical: 桡骨远端骨折(Colles)后腕关节活动度评估；三角纤维软骨复合体损伤与腕尺侧痛
+- id: KE_061
+  name: 腕韧带
+  module: 上肢
+  chapter: 腕关节和手肌动学
+  type: structure
+  difficulty: 3
+  importance: 3
+  desc: 腕韧带分掌侧/背侧/内侧/外侧韧带组。掌侧韧带(如掌侧桡腕韧带)最厚最强；背侧韧带较弱；尺侧副韧带和桡侧副韧带稳定侧方运动；临床相关：腕关节不稳评估中的韧带损伤(月骨周围脱位)
+  syllabus: 第5章·腕关节和手肌动学—理解—第15-16学时
+  textbook: Neumann Ch.7 p.197-199; 基础肌动学 Ch.7
+  courseware: 03 肘、腕、手/腕关节和手运动学.pptx
+  exercises: []
+  exams: []
+  clinical: 腕关节不稳评估中的韧带损伤(月骨周围脱位)
+- id: KE_062
+  name: 腕横韧带与腕管
+  module: 上肢
+  chapter: 腕关节和手肌动学
+  type: structure
+  difficulty: 3
+  importance: 5
+  desc: 腕横韧带(屈肌支持带)张于腕骨沟上方形成骨纤维隧道→腕管；走行结构：正中神经+4条指浅屈肌腱+4条指深屈肌腱+拇长屈肌腱；临床意义：腕管综合征(CarpalTunnelSyndrome)—正中神经卡压最常见部位
+  syllabus: 第5章·腕关节和手肌动学—掌握/重点—第15-16学时
+  textbook: Neumann Ch.7 p.199-200; 基础肌动学 Ch.7
+  courseware: 03 肘、腕、手/腕关节和手运动学.pptx
+  exercises:
+  - 名词解释-腕:腕管
+  - 简答题-腕:腕管构成及走行结构
+  - 选择题-腕:腕管内容物(正中N+9腱)
+  exams:
+  - 2024A卷-涉及腕管相关概念
+  clinical: 腕管综合征(Carpal Tunnel Syndrome)—正中神经卡压最常见部位
+- id: KE_063
+  name: 手部骨构成
+  module: 上肢
+  chapter: 腕关节和手肌动学
+  type: structure
+  difficulty: 2
+  importance: 3
+  desc: 手骨由腕骨(8块)+掌骨(5块)+指骨(14块)构成。掌骨分底/体/头三部分；指骨：近节/中节/远节(拇指仅近+远节)；临床相关：手外伤后骨性结构重建
+  syllabus: 第5章·腕关节和手肌动学—理解—第15-16学时
+  textbook: Neumann Ch.8 p.221-225; 基础肌动学 Ch.8
+  courseware: 03 肘、腕、手/腕关节和手运动学.pptx
+  exercises:
+  - 填空题-腕:手骨总数(27块)
+  exams: []
+  clinical: 手外伤后骨性结构重建
+- id: KE_064
+  name: 手部关节
+  module: 上肢
+  chapter: 腕关节和手肌动学
+  type: concept
+  difficulty: 3
+  importance: 4
+  desc: 手部关节包括腕掌关节(腕掌关节)、掌指关节(掌指关节)、指间关节（远侧指间关节）；临床意义：类风湿关节炎好发掌指关节关节；掌指关节关节侧副韧带挛缩→屈曲受限
+  syllabus: 第5章·腕关节和手肌动学—掌握—第15-16学时
+  textbook: Neumann Ch.8 p.225-231; 基础肌动学 Ch.8
+  courseware: 03 肘、腕、手/腕关节和手运动学.pptx
+  exercises:
+  - 选择题-腕:MCP关节类型(髁状)
+  exams: []
+  clinical: 类风湿关节炎好发掌指关节关节；掌指关节关节侧副韧带挛缩→屈曲受限
+- id: KE_065
+  name: 第一腕掌关节(拇指鞍状关节)
+  module: 上肢
+  chapter: 腕关节和手肌动学
+  type: theory
+  difficulty: 4
+  importance: 4
+  desc: 第1掌骨底与大多角骨构成的鞍状关节，使拇指具备对掌功能；运动：屈/伸、外展/内收、对掌/复位；鞍状曲面凹凸互补→大范围多轴运动；临床意义：拇指腕掌关节炎(腕掌关节骨关节炎)；对掌功能障碍→手功能评分下降
+  syllabus: 第5章·腕关节和手肌动学—掌握/重点—第15-16学时
+  textbook: Neumann Ch.8 p.232-237 Fig.8.5; 基础肌动学 Ch.8
+  courseware: 03 肘、腕、手/腕关节和手运动学.pptx
+  exercises:
+  - 选择题-腕:拇指CM关节类型(鞍状)
+  exams: []
+  clinical: 拇指腕掌关节炎(腕掌关节 骨关节炎)；对掌功能障碍→手功能评分下降
+- id: KE_066
+  name: 支配腕手运动的肌肉
+  module: 上肢
+  chapter: 腕关节和手肌动学
+  type: structure
+  difficulty: 4
+  importance: 5
+  desc: 跨越腕关节产生运动的肌肉：腕屈肌（掌长肌）、腕伸肌（尺侧腕伸肌）、指屈肌（深屈肌、拇长屈肌）、指伸肌（小指固有伸肌）；腕尺偏屈曲：尺侧腕屈肌(协同屈腕)并尺偏；临床意义：肌腱损伤修复术后的针对性肌力训练
+  syllabus: 第5章·腕关节和手肌动学—掌握/重点—第15-16学时
+  textbook: Neumann Ch.7 p.204-210 Table 7.3; 基础肌动学 Ch.7-8
+  courseware: 03 肘、腕、手/腕关节和手运动学.pptx
+  exercises:
+  - 选择题-腕:尺侧腕屈肌(尺偏+屈腕)
+  - 简答题-腕:腕手肌肉功能分组
+  exams:
+  - 2024A卷-选择8(尺侧腕屈肌)
+  clinical: 肌腱损伤修复术后的针对性肌力训练
+- id: KE_067
+  name: 手固有肌与神经支配
+  module: 上肢
+  chapter: 腕关节和手肌动学
+  type: structure
+  difficulty: 4
+  importance: 4
+  desc: 手固有肌分三群：鱼际肌（拇收肌→正中神经+尺神经）、小鱼际肌（小指对掌→尺神经）、中间群（背侧4→正中神经+尺神经）；指屈肌腱鞘滑车系统引导屈腱滑动；临床意义：手内在肌萎缩(尺神经损伤→爪形手)；指屈肌腱修复后滑车重建
+  syllabus: 第5章·腕关节和手肌动学—掌握—第15-16学时
+  textbook: Neumann Ch.8 p.256-265; 基础肌动学 Ch.8
+  courseware: 03 肘、腕、手/腕关节和手运动学.pptx
+  exercises:
+  - 简答题-腕:指屈肌腱鞘滑车系统
+  - 选择题-腕:骨间肌/蚓状肌功能(屈MCP伸IP)
+  exams: []
+  clinical: 手内在肌萎缩(尺神经损伤→爪形手)；指屈肌腱修复后滑车重建
+- id: KE_068
+  name: 腕管综合征(临床)
+  module: 上肢
+  chapter: 腕关节和手肌动学
+  type: clinical
+  difficulty: 3
+  importance: 5
+  desc: 腕管内正中神经受卡压→拇指/示指/中指/环指桡侧半麻木+鱼际肌萎缩(晚期)；临床意义：手外伤后功能康复；康复治疗：制动/抗炎/神经滑动/手术松解
+  syllabus: 第5章·腕关节和手肌动学—掌握—第15-16学时
+  textbook: Neumann Ch.7 p.200-201 Clinical Insight 7.1
+  courseware: 03 肘、腕、手/腕关节和手运动学.pptx
+  exercises:
+  - 实践题-腕:腕管综合征生物力学分析
+  - 选择题-腕:腕管综合征症状体征
+  exams:
+  - 2024A卷-涉及正中神经与腕管
+  clinical: 手外伤后功能康复；康复治疗：制动/抗炎/神经滑动/手术松解
+- id: KE_069
+  name: 手功能评估与康复要点
+  module: 上肢
+  chapter: 腕关节和手肌动学
+  type: skill
+  difficulty: 3
+  importance: 4
+  desc: 手功能评估包括：关节活动度、肌力（捏力）、感觉、协调性、精细动作；临床意义：手外伤后康复方案设计；神经损伤后手功能重建
+  syllabus: 第5章·腕关节和手肌动学—掌握(实训)—第15-16学时
+  textbook: 基础肌动学 Ch.8
+  courseware: 03 肘、腕、手/腕关节和手运动学.pptx
+  exercises:
+  - 实践题-手功能评估
+  exams: []
+  clinical: 手外伤后康复方案设计；神经损伤后手功能重建
+- id: KE_230
+  name: 脊柱稳定性
+  module: 躯干
+  chapter: 躯干肌动学
+  type: theory
+  difficulty: 4
+  importance: 4
+  desc: 脊柱稳定性由被动亚系统（韧带）、主动亚系统（腱）和控制亚系统(神经)三方协同维持(Panjabi模型)。被动系统提供基础机械稳定；主动系统动态调节；控制系统提供神经肌肉反馈和预激活；临床意义：核心稳定性训练理论基石；不稳定性腰椎退变→手术融合指征
+  syllabus: 第6章·躯干肌动学—掌握/难点—第17-22学时
+  textbook: Neumann Ch.9 p.310-316; 基础肌动学 Ch.10
+  courseware: 04 脊柱/脊柱运动学.ppt
+  exercises:
+  - 简答题-躯干:脊柱稳定性三系统模型
+  exams: []
+  clinical: 核心稳定性训练理论基石；不稳定性腰椎退变→手术融合指征
+- id: KE_231
+  name: 脊柱灵活性
+  module: 躯干
+  chapter: 躯干肌动学
+  type: theory
+  difficulty: 3
+  importance: 4
+  desc: 脊柱各节段灵活性不同：颈椎最大(C4-5最灵活)、胸椎较小(胸廓限制)、腰椎中等（旋转小）；灵活性要求：维持正常功能活动/缓冲冲击/协调体位；灵活vs稳定=脊柱生物力学核心矛盾；临床意义：脊柱灵活性测评(FlexibilityTest)；胸椎灵活性训练是肩颈康复重要环节
+  syllabus: 第6章·躯干肌动学—掌握—第17-22学时
+  textbook: Neumann Ch.9 p.312-316 Table 9.2
+  courseware: 04 脊柱/脊柱运动学.ppt
+  exercises:
+  - 选择题-躯干:脊柱各节段灵活性对比
+  exams: []
+  clinical: 脊柱灵活性测评(Flexibility Test)；胸椎灵活性训练是肩颈康复重要环节
+- id: KE_232
+  name: 躯干肌肉协同
+  module: 躯干
+  chapter: 躯干肌动学
+  type: theory
+  difficulty: 4
+  importance: 4
+  desc: 躯干肌肉按功能分层分群：前群（腹横肌）、后群（腰方肌）、侧群（腹斜肌协同侧屈）。协同模式：屈曲时腹肌离心控制+竖脊肌先后动用；抗旋转时腹内外斜肌/多裂肌协同。呼吸时腹横肌/膈肌/盆底肌协调维持腹内压；临床意义：下背痛患者腹横肌/多裂肌激活延迟；核心肌群再训练方案设计
+  syllabus: 第6章·躯干肌动学—掌握/难点—第17-22学时
+  textbook: Neumann Ch.10 p.325-340; 基础肌动学 Ch.10
+  courseware: 04 脊柱/脊柱运动学.ppt
+  exercises:
+  - 简答题-躯干:躯干屈伸时肌肉协同
+  exams: []
+  clinical: 下背痛患者腹横肌/多裂肌激活延迟；核心肌群再训练方案设计
+- id: KE_233
+  name: Local vs Global Muscle系统
+  module: 躯干
+  chapter: 躯干肌动学
+  type: theory
+  difficulty: 4
+  importance: 5
+  desc: 躯干肌肉功能二分：Local（深层）系统→多裂肌/腹横肌/腰方肌内侧/膈肌/盆底肌→节段性稳定/控制椎间位移/精细调节；Global（浅层）系统→竖脊肌/腹直肌/腹外斜肌→产生大范围力矩和方向性运动；两者协同失调→脊柱稳定性下降→损伤风险增加；临床意义：下背痛康复核心理论：Local系统激活训练（多裂肌）优先于Global系统肌力训练
+  syllabus: 第6章·躯干肌动学—掌握/重点—第17-22学时
+  textbook: Neumann Ch.10 p.340-354; 基础肌动学 Ch.10
+  courseware: 04 脊柱/脊柱运动学.ppt
+  exercises:
+  - 简答题-躯干:Local vs Global Muscle
+  - 综合分析题-躯干:核心肌群功能分区
+  exams:
+  - 2024A卷-可能涉及协同概念
+  clinical: 下背痛康复核心理论：Local系统激活训练（多裂肌）优先于Global系统肌力训练
+- id: KE_234
+  name: 骶髂关节
+  module: 躯干
+  chapter: 躯干肌动学
+  type: structure
+  difficulty: 3
+  importance: 3
+  desc: 骶骨与髂骨构成的微动滑膜关节(关节面呈耳状面)，由骶髂前韧带/后韧带/骨间韧带/骶棘韧带/骶结节韧带加固；主要功能：传递躯干重量至下肢/缓冲冲击/辅助腰骶稳定；运动范围极小(约2-4度旋转)；临床相关：骶髂关节功能障碍(SIJD)→下背痛/臀部痛；妊娠期骶髂韧带松弛→骨盆不稳定
+  syllabus: 第6章·躯干肌动学—理解—第17-22学时
+  textbook: Neumann Ch.9 p.296-297; 基础肌动学 Ch.9
+  courseware: 04 脊柱/脊柱运动学.ppt
+  exercises:
+  - 选择题-躯干:骶髂关节面(耳状面)
+  exams:
+  - 2024A卷-选择13(骶髂关节面)
+  clinical: 骶髂关节功能障碍(SIJD)→下背痛/臀部痛；妊娠期骶髂韧带松弛→骨盆不稳定
+- id: KE_240
+  name: 脊柱构成与整体观
+  module: 躯干
+  chapter: 躯干肌动学
+  type: structure
+  difficulty: 2
+  importance: 4
+  desc: 脊柱由24块椎骨(C7+T12+L5)+骶骨+尾骨构成，通过椎间盘和韧带连接；侧面观：4个生理弯曲（骶后凸）；椎体和椎弓围成椎孔→椎管(容纳脊髓)；临床意义：脊柱侧弯筛查；脊柱退行性变评估
+  syllabus: 第6章·躯干肌动学—掌握—第17-22学时
+  textbook: Neumann Ch.9 p.273-278; 基础肌动学 Ch.9
+  courseware: 04 脊柱/脊柱运动学.ppt
+  exercises:
+  - 选择题-躯干:椎体和椎弓围成(椎孔/椎管)
+  exams:
+  - 2024A卷-选择11(椎孔)
+  clinical: 脊柱侧弯筛查；脊柱退行性变评估
+- id: KE_241
+  name: 椎骨形态与分区特征
+  module: 躯干
+  chapter: 躯干肌动学
+  type: structure
+  difficulty: 3
+  importance: 4
+  desc: 椎骨一般形态：椎体+椎弓(椎弓根+椎板)+7个突起（关节突4）；颈椎：横突孔(椎A通过)/棘突分叉/椎体小；胸椎：肋凹/棘突长下垂/椎孔圆；腰椎：椎体大呈肾形/棘突板状水平/椎孔三角形；临床意义：颈椎骨质增生→横突孔狭窄→椎A供血不足；腰椎弓根钉置入定位
+  syllabus: 第6章·躯干肌动学—掌握—第17-22学时
+  textbook: Neumann Ch.9 p.273-276; 基础肌动学 Ch.9
+  courseware: 04 脊柱/脊柱运动学.ppt
+  exercises:
+  - 选择题-躯干:颈椎横突孔(椎动脉)
+  - 选择题-躯干:腰椎椎体形态
+  exams:
+  - 2024A卷-选择12(颈椎横突孔)
+  clinical: 颈椎骨质增生→横突孔狭窄→椎A供血不足；腰椎弓根钉置入定位
+- id: KE_242
+  name: 脊柱生理弯曲
+  module: 躯干
+  chapter: 躯干肌动学
+  type: concept
+  difficulty: 2
+  importance: 5
+  desc: 胎儿期仅胸后凸+骶后凸(原发曲)，抬头后颈前凸(2-3m)+站立后腰前凸(12-18m)(继发曲)；临床意义：脊柱后凸(驼背)/前凸增大(挺腰姿势)/平背综合征
+  syllabus: 第6章·躯干肌动学—掌握/重点—第17-22学时
+  textbook: Neumann Ch.9 p.278-280; 基础肌动学 Ch.9
+  courseware: 04 脊柱/脊柱运动学.ppt
+  exercises:
+  - 选择题-躯干:生理曲度作用(缓冲压力)
+  - 简答题-躯干:生理曲度形成/维持/意义
+  exams:
+  - 2024A卷-选择10(生理曲度)
+  clinical: 脊柱后凸(驼背)/前凸增大(挺腰姿势)/平背综合征
+- id: KE_243
+  name: 椎间盘
+  module: 躯干
+  chapter: 躯干肌动学
+  type: structure
+  difficulty: 3
+  importance: 5
+  desc: 椎间盘位于相邻椎体间(C2-S1共23个)，由髓核(纤维软骨基质+蛋白聚糖核心)+纤维环（Ⅱ型胶原板层同心排列）构成；作用：缓冲负荷/允许运动/稳定脊柱；脊柱屈伸时髓核在椎间盘内前后游动；临床意义：腰椎间盘突出症(后外侧突出→压迫神经根)；髓核含水量随年龄↓→椎间盘退变
+  syllabus: 第6章·躯干肌动学—掌握/重点—第17-22学时
+  textbook: Neumann Ch.9 p.280-288; 基础肌动学 Ch.9-10
+  courseware: 04 脊柱/脊柱运动学.ppt
+  exercises:
+  - 简答题-躯干:椎间盘构成和作用
+  - 综合分析题-躯干:脊柱屈伸时髓核游动/椎间孔变化
+  exams:
+  - 2024A卷-简化/填空涉及
+  clinical: 腰椎间盘突出症(后外侧突出→压迫神经根)；髓核含水量随年龄↓→椎间盘退变
+- id: KE_244
+  name: 关节突关节(椎间关节)
+  module: 躯干
+  chapter: 躯干肌动学
+  type: structure
+  difficulty: 3
+  importance: 4
+  desc: 相邻椎骨上/下关节突构成的滑膜关节，决定各节段运动方向和范围。颈椎关节突面近水平(45度)→屈伸/侧屈/旋转灵活；胸椎关节突面冠状位(60度)→旋转受限侧屈尚可；腰椎关节突面矢状位(90度寰枢除外)→屈伸灵活旋转受限。L5-S1关节突面较腰椎更偏向冠状位；临床意义：关节突关节紊乱→下背痛；关节突关节退变→椎管狭窄
+  syllabus: 第6章·躯干肌动学—掌握—第17-22学时
+  textbook: Neumann Ch.9 p.289-291; 基础肌动学 Ch.9
+  courseware: 04 脊柱/脊柱运动学.ppt
+  exercises:
+  - 选择题-躯干:关节突关节方向与运动关系
+  exams:
+  - 2024A卷-填空6(寰枢L5-S1关节突方向)
+  clinical: 关节突关节紊乱→下背痛；关节突关节退变→椎管狭窄
+- id: KE_245
+  name: 椎间孔
+  module: 躯干
+  chapter: 躯干肌动学
+  type: concept
+  difficulty: 3
+  importance: 4
+  desc: 相邻椎骨的椎弓根切迹围成的骨性通道，容纳脊神经根+节段血管。脊柱屈曲时椎间孔增大；临床意义：椎间孔狭窄症；神经根阻滞术定位
+  syllabus: 第6章·躯干肌动学—掌握—第17-22学时
+  textbook: Neumann Ch.9 p.291 Fig.9.12
+  courseware: 04 脊柱/脊柱运动学.ppt
+  exercises:
+  - 综合分析题-躯干:脊柱屈伸时椎间孔变化
+  exams: []
+  clinical: 椎间孔狭窄症；神经根阻滞术定位
+- id: KE_246
+  name: 脊柱韧带
+  module: 躯干
+  chapter: 躯干肌动学
+  type: structure
+  difficulty: 3
+  importance: 4
+  desc: 主要脊柱韧带：前纵韧带(前纵韧带→限制过伸)、后纵韧带（椎体后方）、黄韧带（保护椎管）、棘间韧带/棘上韧带/横突间韧带/项韧带(Nuchallig.)；临床意义：黄韧带肥厚→腰椎管狭窄典型原因；后纵韧带骨化(O后纵韧带)→颈椎压迫症
+  syllabus: 第6章·躯干肌动学—掌握—第17-22学时
+  textbook: Neumann Ch.9 p.291-294; 基础肌动学 Ch.9
+  courseware: 04 脊柱/脊柱运动学.ppt
+  exercises:
+  - 填空题-躯干:前纵韧带+黄韧带
+  exams:
+  - 2024A卷-填空4(前纵韧带+黄韧带)
+  clinical: 黄韧带肥厚→腰椎管狭窄典型原因；后纵韧带骨化(O后纵韧带)→颈椎压迫症
+- id: KE_247
+  name: 颈椎运动学
+  module: 躯干
+  chapter: 躯干肌动学
+  type: theory
+  difficulty: 4
+  importance: 5
+  desc: 颈椎分上颈椎(C0-C1-C2)和下颈椎(C3-C7)；上颈椎：寰枕关节（侧屈）+寰枢关节(旋转50%颈部旋转)；下颈椎：屈伸/侧屈/旋转组合；头前伸姿势→上颈椎过伸+下颈椎屈曲→上下颈椎运动方向分离异常；临床意义：头前伸姿势→颈痛/紧张性头痛；挥鞭伤(Whiplash)→寰枢韧带损伤
+  syllabus: 第6章·躯干肌动学—掌握/难点—第17-22学时
+  textbook: Neumann Ch.9 p.295-304; 基础肌动学 Ch.9-10
+  courseware: 04 脊柱/脊柱运动学.ppt
+  exercises:
+  - 选择题-躯干:寰枢关节旋转功能
+  - 简答题-躯干:上/下颈椎运动学
+  exams:
+  - 2024A卷-填空5(头前伸上下颈椎)
+  clinical: 头前伸姿势→颈痛/紧张性头痛；挥鞭伤(Whiplash)→寰枢韧带损伤
+- id: KE_248
+  name: 胸椎连接与运动
+  module: 躯干
+  chapter: 躯干肌动学
+  type: theory
+  difficulty: 3
+  importance: 3
+  desc: 胸椎+肋骨+胸骨构成胸廓整体；胸椎运动受限(关节突面冠状位+肋椎关节限制)：屈伸30-40度/侧屈25-30度/旋转25-35度；肋椎关节(肋头+椎体+椎间盘)和肋横突关节辅助呼吸运动；临床相关：胸椎灵活性不足→代偿性腰颈负荷增加；胸椎后凸增大→老年性驼背
+  syllabus: 第6章·躯干肌动学—理解—第17-22学时
+  textbook: Neumann Ch.9 p.304-307; 基础肌动学 Ch.9
+  courseware: 04 脊柱/脊柱运动学.ppt
+  exercises:
+  - 选择题-躯干:胸椎运动范围特点
+  exams: []
+  clinical: 胸椎灵活性不足→代偿性腰颈负荷增加；胸椎后凸增大→老年性驼背
+- id: KE_249
+  name: 腰椎连接与运动
+  module: 躯干
+  chapter: 躯干肌动学
+  type: theory
+  difficulty: 3
+  importance: 4
+  desc: 腰椎椎体最大/椎间盘最厚/关节突面矢状位；L4-L5和L5-S1节段承受最大负荷和运动量；腰椎屈伸范围约60度（L5-S1占主导）、侧屈约25度、旋转受限(关节突方向限制)；骶髂关节面：耳状面，传递躯干重量→下肢；临床意义：L5-S1节段退变/椎间盘突出发病率最高；骶髂关节功能障碍→下背痛
+  syllabus: 第6章·躯干肌动学—掌握—第17-22学时
+  textbook: Neumann Ch.9 p.307-310; 基础肌动学 Ch.9
+  courseware: 04 脊柱/脊柱运动学.ppt
+  exercises:
+  - 选择题-躯干:L4-5运动特点
+  - 选择题-躯干:骶髂关节面
+  exams:
+  - 2024A卷-选择13(骶髂关节面)
+  clinical: L5-S1节段退变/椎间盘突出发病率最高；骶髂关节功能障碍→下背痛
+- id: KE_070
+  name: 髋关节及骨盆构成
+  module: 下肢
+  chapter: 骨盆和髋关节肌动学
+  type: structure
+  difficulty: 2
+  importance: 4
+  desc: 骨盆由左右髋骨（髂骨/坐骨/耻骨）、骶骨、尾骨构成的骨环；髋关节为多轴球窝关节（股骨头+髋臼），提供3个自由度；临床意义：骨盆骨折与髋关节置换的解剖学基础
+  syllabus: 第7章·骨盆和髋关节肌动学—掌握—理论第1-2学时
+  textbook: Neumann Ch.11-12; 基础肌动学 Ch.7
+  courseware: 05 骨盆带和髋关节/髋和骨盆关节运动学.key
+  exercises: []
+  exams: []
+  clinical: 骨盆骨折与髋关节置换的解剖学基础
+- id: KE_071
+  name: 股骨形态（颈干角/前倾角）
+  module: 下肢
+  chapter: 骨盆和髋关节肌动学
+  type: structure
+  difficulty: 3
+  importance: 5
+  desc: 颈干角（正常约125度±5度）连接股骨颈与股骨干；前倾角（正常约12-15度）股骨颈相对股骨髁横轴的前倾角度。二者决定髋关节力线与下肢旋转；临床意义：髋内翻→下肢短缩/髋外展受限；髋外翻→股骨颈应力骨折风险；前倾角过大→内八字步态
+  syllabus: 第7章·骨盆和髋关节肌动学—掌握/重点—理论第1-2学时
+  textbook: Neumann Ch.12; 基础肌动学 Ch.7
+  courseware: 05 骨盆带和髋关节/髋和骨盆关节运动学.key
+  exercises:
+  - 名词解释-颈干角
+  - 简答题-颈干角+前倾角异常影响
+  exams:
+  - 2024A卷-简答(颈干角+前倾角)
+  - 历年常考名解
+  clinical: 髋内翻→下肢短缩/髋外展受限；髋外翻→股骨颈应力骨折风险；前倾角过大→内八字步态
+- id: KE_072
+  name: 髋周韧带（髂股/坐股/耻股）
+  module: 下肢
+  chapter: 骨盆和髋关节肌动学
+  type: structure
+  difficulty: 3
+  importance: 4
+  desc: 髂股韧带（人字韧带/Y韧带）→限制髋过伸和外旋；坐股韧带→限制内旋和内收；耻股韧带→限制外展和外旋；临床意义：髋关节囊韧带紧张挛缩限制关节活动度；关节松动术牵伸方向选择依据
+  syllabus: 第7章·骨盆和髋关节肌动学—掌握—理论第1-2学时
+  textbook: Neumann Ch.12; 基础肌动学 Ch.7
+  courseware: 05 骨盆带和髋关节/髋和骨盆关节运动学.key
+  exercises:
+  - 填空题-髂股韧带
+  exams:
+  - 2024A卷-填空7(髂股韧带)
+  clinical: 髋关节囊韧带紧张挛缩限制关节活动度；关节松动术牵伸方向选择依据
+- id: KE_073
+  name: 髋关节运动形式
+  module: 下肢
+  chapter: 骨盆和髋关节肌动学
+  type: concept
+  difficulty: 2
+  importance: 3
+  desc: 3自由度多轴运动：矢状面屈（120-140度）/伸（10-30度）；临床相关：髋关节活动度评估为康复治疗提供基线
+  syllabus: 第7章·骨盆和髋关节肌动学—掌握—理论第1-2学时
+  textbook: Neumann Ch.12; 基础肌动学 Ch.7
+  courseware: 05 骨盆带和髋关节/髋和骨盆关节运动学.key
+  exercises: []
+  exams: []
+  clinical: 髋关节活动度评估为康复治疗提供基线
+- id: KE_074
+  name: 髋周肌肉协同
+  module: 下肢
+  chapter: 骨盆和髋关节肌动学
+  type: concept
+  difficulty: 3
+  importance: 5
+  desc: 屈肌（髂腰肌/股直肌/缝匠肌）；临床意义：臀大肌无力→上身后仰代偿爬楼梯；髂腰肌紧张→骨盆前倾
+  syllabus: 第7章·骨盆和髋关节肌动学—掌握—理论第3-4学时
+  textbook: Neumann Ch.12; 基础肌动学 Ch.7
+  courseware: 05 骨盆带和髋关节/髋和骨盆关节运动学.key
+  exercises:
+  - 选择题-最强伸肌(臀大肌)
+  - 选择题-屈髋屈膝(缝匠肌)
+  exams:
+  - 2024A卷-选择15(臀大肌)
+  - 2024A卷-选择16(缝匠肌)
+  clinical: 臀大肌无力→上身后仰代偿爬楼梯；髂腰肌紧张→骨盆前倾
+- id: KE_075
+  name: 骨盆空间位置维持
+  module: 下肢
+  chapter: 骨盆和髋关节肌动学
+  type: theory
+  difficulty: 3
+  importance: 4
+  desc: 矢状面（前倾/后倾）：腹直肌+臀大肌→后倾力；髂腰肌+竖脊肌→前倾力；冠状面（侧倾/侧降）：臀中肌/臀小肌/内收肌群维持骨盆水平；临床意义：下交叉综合征：腹肌弱+髋屈肌紧→骨盆前倾
+  syllabus: 第7章·骨盆和髋关节肌动学—掌握—理论第3-4学时
+  textbook: Neumann Ch.11; 基础肌动学
+  courseware: 05 骨盆带和髋关节/髋和骨盆关节运动学.key
+  exercises:
+  - 简答题-骨盆前倾原因(肌肉失衡)
+  exams:
+  - 2024A卷-简答(骨盆前倾原因-肌肉失衡)
+  clinical: 下交叉综合征：腹肌弱+髋屈肌紧→骨盆前倾
+- id: KE_076
+  name: 单腿支撑时骨盆维持与Trendelenburg征
+  module: 下肢
+  chapter: 骨盆和髋关节肌动学
+  type: theory
+  difficulty: 4
+  importance: 5
+  desc: 单腿站立时臀中肌/臀小肌（髋外展肌群）收缩维持骨盆水平；Trendelenburg征（对侧骨盆下降）→臀中肌无力；躯干向支撑侧侧倾代偿→Trendelenburg代偿步态；临床意义：Trendelenburg征评估髋外展肌力；臀中肌强化训练为髋关节置换术后核心康复措施
+  syllabus: 第7章·骨盆和髋关节肌动学—掌握/难点—理论第3-4学时
+  textbook: Neumann Ch.12; 基础肌动学 Ch.7
+  courseware: 05 骨盆带和髋关节/髋和骨盆关节运动学.key
+  exercises:
+  - 简答题-臀中肌稳定+代偿模式
+  exams:
+  - 2024A卷-简答(臀中肌稳定+代偿模式)
+  clinical: Trendelenburg征评估髋外展肌力；臀中肌强化训练为髋关节置换术后核心康复措施
+- id: KE_077
+  name: 颈干角/前倾角异常对下肢力线影响
+  module: 下肢
+  chapter: 骨盆和髋关节肌动学
+  type: clinical
+  difficulty: 4
+  importance: 5
+  desc: 髋内翻（<120度）→股骨颈缩短→外展受限；临床意义：先天性髋关节发育不良（颈干角增大）；股骨颈骨折内固定角度选择
+  syllabus: 第7章·骨盆和髋关节肌动学—掌握/重点—理论第1-2学时
+  textbook: Neumann Ch.12; 基础肌动学 Ch.7
+  courseware: 05 骨盆带和髋关节/髋和骨盆关节运动学.key
+  exercises:
+  - 简答题-颈干角+前倾角
+  - 选择题-髋关节反应力增加(单腿持重物)
+  exams:
+  - 2024A卷-选择14(关节反应力)
+  clinical: 先天性髋关节发育不良（颈干角增大）；股骨颈骨折内固定角度选择
+- id: KE_080
+  name: 膝关节构成
+  module: 下肢
+  chapter: 膝关节肌动学
+  type: structure
+  difficulty: 2
+  importance: 4
+  desc: 膝关节由股骨髁+胫骨平台+髌骨构成，为人体最大滑膜关节；包括胫股关节（内侧/外侧）和髌股关节；临床意义：膝关节置换术解剖基础
+  syllabus: 第8章·膝关节肌动学—掌握—理论第5-6学时
+  textbook: Neumann Ch.13; 基础肌动学 Ch.8
+  courseware: 06 膝关节/膝关节运动学.key
+  exercises: []
+  exams: []
+  clinical: 膝关节置换术解剖基础
+- id: KE_081
+  name: 膝关节韧带（MCL/LCL/ACL/PCL）
+  module: 下肢
+  chapter: 膝关节肌动学
+  type: structure
+  difficulty: 3
+  importance: 5
+  desc: 内侧副韧带（内侧副韧带）→限制外翻；外侧副韧带（外侧副韧带）→限制内翻；前交叉韧带（前交叉韧带）→限制胫骨前移；后交叉韧带（后交叉韧带）→限制胫骨后移；临床意义：前交叉韧带损伤→前抽屉试验/Lachman试验；内侧副韧带损伤→外翻应力试验
+  syllabus: 第8章·膝关节肌动学—掌握/重点—理论第5-6学时
+  textbook: Neumann Ch.13; 基础肌动学 Ch.8
+  courseware: 06 膝关节/膝关节运动学.key
+  exercises:
+  - 选择题-ACL功能
+  - 简答题-膝关节韧带功能
+  exams:
+  - 2024A卷-相关选择题
+  clinical: 前交叉韧带损伤→前抽屉试验/Lachman试验；内侧副韧带损伤→外翻应力试验
+- id: KE_082
+  name: 半月板
+  module: 下肢
+  chapter: 膝关节肌动学
+  type: structure
+  difficulty: 3
+  importance: 4
+  desc: 内侧半月板（C形，活动度小，易损伤）和外侧半月板（O形，活动度大）；功能：缓冲负荷/增加关节匹配度/稳定关节；临床意义：半月板撕裂→关节交锁/McMurray试验阳性
+  syllabus: 第8章·膝关节肌动学—掌握—理论第5-6学时
+  textbook: Neumann Ch.13; 基础肌动学 Ch.8
+  courseware: 06 膝关节/膝关节运动学.key
+  exercises:
+  - 选择题-半月板功能
+  exams: []
+  clinical: 半月板撕裂→关节交锁/McMurray试验阳性
+- id: KE_083
+  name: 膝关节运动形式与螺旋归位机制
+  module: 下肢
+  chapter: 膝关节肌动学
+  type: theory
+  difficulty: 4
+  importance: 5
+  desc: 膝关节屈伸约0-140度。螺旋归位机制（Screw-HomeMechanism）：伸膝末期胫骨外旋约10-15度锁定膝关节于伸直位；屈膝时胫骨内旋解锁；临床意义：膝关节伸直受限→螺旋归位机制障碍；前交叉韧带损伤影响胫骨旋转控制
+  syllabus: 第8章·膝关节肌动学—掌握/难点—理论第5-6学时
+  textbook: Neumann Ch.13; 基础肌动学 Ch.8
+  courseware: 06 膝关节/膝关节运动学.key
+  exercises:
+  - 名词解释-螺旋归位机制
+  - 简答题-螺旋归位机制
+  exams:
+  - 2024A卷-名解(螺旋归位机制)
+  clinical: 膝关节伸直受限→螺旋归位机制障碍；前交叉韧带损伤影响胫骨旋转控制
+- id: KE_084
+  name: Q角
+  module: 下肢
+  chapter: 膝关节肌动学
+  type: concept
+  difficulty: 3
+  importance: 4
+  desc: Q角（股四头肌角）：髂前上棘→髌骨中点→胫骨粗隆连线的夹角，正常男性约10-15度、女性约15-20度；临床意义：Q角增大→髌股关节综合征/髌骨脱位风险增加
+  syllabus: 第8章·膝关节肌动学—掌握—理论第5-6学时
+  textbook: Neumann Ch.13; 基础肌动学 Ch.8
+  courseware: 06 膝关节/膝关节运动学.key
+  exercises:
+  - 名词解释-Q角
+  exams: []
+  clinical: Q角增大→髌股关节综合征/髌骨脱位风险增加
+- id: KE_085
+  name: 髌股关节
+  module: 下肢
+  chapter: 膝关节肌动学
+  type: structure
+  difficulty: 3
+  importance: 4
+  desc: 髌骨与股骨滑车沟构成的关节；髌骨功能：增加股四头肌力臂/保护膝关节；髌骨稳定性依赖股四头肌/髌腱/支持带；临床意义：髌股关节疼痛综合征（髌股关节疼痛综合征）；髌骨软化症
+  syllabus: 第8章·膝关节肌动学—掌握—理论第5-6学时
+  textbook: Neumann Ch.13; 基础肌动学 Ch.8
+  courseware: 06 膝关节/膝关节运动学.key
+  exercises:
+  - 选择题-髌骨功能
+  exams: []
+  clinical: 髌股关节疼痛综合征（髌股关节疼痛综合征）；髌骨软化症
+- id: KE_086
+  name: 膝关节肌肉协同
+  module: 下肢
+  chapter: 膝关节肌动学
+  type: concept
+  difficulty: 3
+  importance: 4
+  desc: 伸膝：股四头肌（股直肌/股外侧肌/股内侧肌/股中间肌）；临床意义：股四头肌无力→膝关节不稳；腘绳肌紧张→膝关节屈曲挛缩
+  syllabus: 第8章·膝关节肌动学—掌握—理论第5-6学时
+  textbook: Neumann Ch.13; 基础肌动学 Ch.8
+  courseware: 06 膝关节/膝关节运动学.key
+  exercises:
+  - 选择题-伸膝肌群
+  exams: []
+  clinical: 股四头肌无力→膝关节不稳；腘绳肌紧张→膝关节屈曲挛缩
+- id: KE_090
+  name: 踝关节构成
+  module: 下肢
+  chapter: 踝足肌动学
+  type: structure
+  difficulty: 2
+  importance: 4
+  desc: 踝关节（距小腿关节）由胫骨下端+腓骨下端+距骨构成，为屈戌关节（铰链关节），主要运动为背屈/跖屈；临床意义：踝关节扭伤解剖基础
+  syllabus: 第9章·踝足肌动学—掌握—理论第7-8学时
+  textbook: Neumann Ch.14; 基础肌动学 Ch.9
+  courseware: 07 踝足/踝足关节运动学.key
+  exercises: []
+  exams: []
+  clinical: 踝关节扭伤解剖基础
+- id: KE_091
+  name: 踝关节韧带
+  module: 下肢
+  chapter: 踝足肌动学
+  type: structure
+  difficulty: 3
+  importance: 5
+  desc: 外侧韧带（距腓前韧带距腓前韧带/距腓后韧带距腓后韧带/跟腓韧带跟腓韧带）→限制内翻；内侧韧带（三角韧带）→限制外翻。外侧韧带损伤更常见；临床意义：踝关节内翻扭伤→距腓前韧带损伤最常见；三角韧带损伤→外翻暴力
+  syllabus: 第9章·踝足肌动学—掌握/重点—理论第7-8学时
+  textbook: Neumann Ch.14; 基础肌动学 Ch.9
+  courseware: 07 踝足/踝足关节运动学.key
+  exercises:
+  - 选择题-踝关节外侧韧带
+  - 简答题-踝关节韧带
+  exams:
+  - 2024A卷-相关选择题
+  clinical: 踝关节内翻扭伤→距腓前韧带损伤最常见；三角韧带损伤→外翻暴力
+- id: KE_092
+  name: 距下关节
+  module: 下肢
+  chapter: 踝足肌动学
+  type: structure
+  difficulty: 3
+  importance: 4
+  desc: 距骨与跟骨构成的关节，主要运动为内翻/外翻；距下关节运动与踝关节运动协同完成足部适应不平地面；临床意义：距下关节炎→足部疼痛；距下关节活动度评估
+  syllabus: 第9章·踝足肌动学—掌握—理论第7-8学时
+  textbook: Neumann Ch.14; 基础肌动学 Ch.9
+  courseware: 07 踝足/踝足关节运动学.key
+  exercises:
+  - 选择题-距下关节运动
+  exams: []
+  clinical: 距下关节炎→足部疼痛；距下关节活动度评估
+- id: KE_093
+  name: 足弓
+  module: 下肢
+  chapter: 踝足肌动学
+  type: structure
+  difficulty: 3
+  importance: 5
+  desc: 足弓包括内侧纵弓（弹性弓）、外侧纵弓（支撑弓）和横弓；维持结构：骨性结构/韧带（弹簧韧带/跖筋膜）/肌肉（胫骨后肌/腓骨长肌）；功能：缓冲震荡/适应地面/推进；临床意义：扁平足→足弓塌陷；高弓足→足底压力分布异常
+  syllabus: 第9章·踝足肌动学—掌握/重点—理论第7-8学时
+  textbook: Neumann Ch.14; 基础肌动学 Ch.9
+  courseware: 07 踝足/踝足关节运动学.key
+  exercises:
+  - 简答题-足弓维持结构
+  - 选择题-足弓功能
+  exams:
+  - 2024A卷-相关选择题
+  clinical: 扁平足→足弓塌陷；高弓足→足底压力分布异常
+- id: KE_094
+  name: 踝足肌肉协同
+  module: 下肢
+  chapter: 踝足肌动学
+  type: concept
+  difficulty: 3
+  importance: 4
+  desc: 背屈：胫骨前肌/拇长伸肌/趾长伸肌；临床意义：胫骨后肌腱炎→扁平足；腓骨肌腱炎→外翻无力
+  syllabus: 第9章·踝足肌动学—掌握—理论第7-8学时
+  textbook: Neumann Ch.14; 基础肌动学 Ch.9
+  courseware: 07 踝足/踝足关节运动学.key
+  exercises:
+  - 选择题-踝关节背屈肌
+  exams: []
+  clinical: 胫骨后肌腱炎→扁平足；腓骨肌腱炎→外翻无力
+- id: KE_095
+  name: 踝关节凹凸定律应用
+  module: 下肢
+  chapter: 踝足肌动学
+  type: theory
+  difficulty: 4
+  importance: 4
+  desc: 踝关节背屈时距骨（凸面）在踝穴内向后滚动+向前滑动；跖屈时距骨向前滚动+向后滑动。关节松动术方向依据凹凸定律；临床意义：踝关节松动术方向选择；踝关节背屈受限的关节松动治疗
+  syllabus: 第9章·踝足肌动学—掌握/难点—理论第7-8学时
+  textbook: Neumann Ch.14; 基础肌动学 Ch.9
+  courseware: 07 踝足/踝足关节运动学.key
+  exercises:
+  - 简答题-踝关节凹凸定律
+  exams: []
+  clinical: 踝关节松动术方向选择；踝关节背屈受限的关节松动治疗
+- id: KE_100
+  name: 步态周期定义与分期
+  module: 步态
+  chapter: 步态分析基础
+  type: concept
+  difficulty: 2
+  importance: 5
+  desc: 步态周期（GaitCycle）指一侧足跟着地到同侧足跟再次着地的过程；临床意义：步态分析是康复评估的核心内容
+  syllabus: 第10章·步态分析—掌握/重点—理论第1-2学时
+  textbook: Neumann Ch.15; 基础肌动学 Ch.10
+  courseware: 09 步态/步态分析.key
+  exercises:
+  - 选择题-步态周期分期
+  - 简答题-步态周期定义
+  exams:
+  - 2024A卷-相关选择题
+  clinical: 步态分析是康复评估的核心内容
+- id: KE_101
+  name: 步态参数
+  module: 步态
+  chapter: 步态分析基础
+  type: concept
+  difficulty: 2
+  importance: 4
+  desc: 步长（StepLength）：一侧足跟着地到对侧足跟着地的距离；临床意义：步态参数测量评估步行功能
+  syllabus: 第10章·步态分析—掌握—理论第1-2学时
+  textbook: Neumann Ch.15; 基础肌动学 Ch.10
+  courseware: 09 步态/步态分析.key
+  exercises:
+  - 名词解释-步长/步幅
+  exams: []
+  clinical: 步态参数测量评估步行功能
+- id: KE_102
+  name: 支撑相分期
+  module: 步态
+  chapter: 步态分析基础
+  type: concept
+  difficulty: 3
+  importance: 5
+  desc: 支撑相分期：足跟着地（HeelStrike）→足平放（FootFlat）→支撑中期（MidStance）→足跟离地（HeelOff）→足趾离地（ToeOff）；临床意义：支撑相异常分析步态障碍
+  syllabus: 第10章·步态分析—掌握/重点—理论第1-2学时
+  textbook: Neumann Ch.15; 基础肌动学 Ch.10
+  courseware: 09 步态/步态分析.key
+  exercises:
+  - 简答题-支撑相分期
+  exams:
+  - 2024A卷-相关选择题
+  clinical: 支撑相异常分析步态障碍
+- id: KE_103
+  name: 摆动相分期
+  module: 步态
+  chapter: 步态分析基础
+  type: concept
+  difficulty: 2
+  importance: 4
+  desc: 摆动相分期：摆动初期（InitialSwing）→摆动中期（MidSwing）→摆动末期（TerminalSwing）；临床意义：摆动相异常→足下垂/拖步
+  syllabus: 第10章·步态分析—掌握—理论第1-2学时
+  textbook: Neumann Ch.15; 基础肌动学 Ch.10
+  courseware: 09 步态/步态分析.key
+  exercises:
+  - 选择题-摆动相分期
+  exams: []
+  clinical: 摆动相异常→足下垂/拖步
+- id: KE_104
+  name: 步态中骨盆运动
+  module: 步态
+  chapter: 步态分析基础
+  type: theory
+  difficulty: 3
+  importance: 4
+  desc: 步态中骨盆三维运动：矢状面前后倾约4度、冠状面侧倾约5度、水平面旋转约8度；骨盆运动减少能耗/增加步幅；临床意义：骨盆运动异常→步态效率下降
+  syllabus: 第10章·步态分析—掌握—理论第3-4学时
+  textbook: Neumann Ch.15; 基础肌动学 Ch.10
+  courseware: 09 步态/步态分析.key
+  exercises:
+  - 选择题-骨盆运动
+  exams: []
+  clinical: 骨盆运动异常→步态效率下降
+- id: KE_105
+  name: 步态中髋关节运动
+  module: 步态
+  chapter: 步态分析基础
+  type: theory
+  difficulty: 3
+  importance: 4
+  desc: 髋关节在步态中：足跟着地时屈曲约25度→支撑中期伸直→足趾离地时过伸约10度→摆动相屈曲约25度；主要肌群：髂腰肌（屈髋）、臀大肌（伸髋）、臀中肌（稳定骨盆）；临床意义：臀大肌无力→伸髋障碍；臀中肌无力→Trendelenburg步态
+  syllabus: 第10章·步态分析—掌握—理论第3-4学时
+  textbook: Neumann Ch.15; 基础肌动学 Ch.10
+  courseware: 09 步态/步态分析.key
+  exercises:
+  - 选择题-髋关节步态运动
+  exams: []
+  clinical: 臀大肌无力→伸髋障碍；臀中肌无力→Trendelenburg步态
+- id: KE_106
+  name: 步态中膝关节运动
+  module: 步态
+  chapter: 步态分析基础
+  type: theory
+  difficulty: 3
+  importance: 4
+  desc: 膝关节在步态中：足跟着地时屈曲约5度→支撑初期屈曲约15度（缓冲）→支撑中期伸直→摆动相屈曲约60度（足廓清）；主要肌群：股四头肌（控制屈膝）、腘绳肌（控制伸膝）；临床意义：股四头肌无力→膝屈曲塌陷；膝关节僵硬→摆动相障碍
+  syllabus: 第10章·步态分析—掌握—理论第3-4学时
+  textbook: Neumann Ch.15; 基础肌动学 Ch.10
+  courseware: 09 步态/步态分析.key
+  exercises:
+  - 选择题-膝关节步态运动
+  exams: []
+  clinical: 股四头肌无力→膝屈曲塌陷；膝关节僵硬→摆动相障碍
+- id: KE_107
+  name: 步态中踝关节运动
+  module: 步态
+  chapter: 步态分析基础
+  type: theory
+  difficulty: 3
+  importance: 4
+  desc: 踝关节在步态中：足跟着地时跖屈约5度→支撑初期背屈约10度→支撑中期背屈约5度→足趾离地时跖屈约20度；主要肌群：胫骨前肌（控制跖屈）、小腿三头肌（推进）；临床意义：胫骨前肌无力→足下垂；小腿三头肌无力→推进力下降
+  syllabus: 第10章·步态分析—掌握—理论第3-4学时
+  textbook: Neumann Ch.15; 基础肌动学 Ch.10
+  courseware: 09 步态/步态分析.key
+  exercises:
+  - 选择题-踝关节步态运动
+  exams: []
+  clinical: 胫骨前肌无力→足下垂；小腿三头肌无力→推进力下降
+- id: KE_108
+  name: 步态能量消耗
+  module: 步态
+  chapter: 步态分析基础
+  type: theory
+  difficulty: 3
+  importance: 3
+  desc: 正常步态能量消耗约0.15-0.20mlO2/kg/m；能量节省机制：重心垂直位移最小化（约5cm）、动能与势能转换、肌肉离心收缩储能；临床相关：步态异常→能量消耗增加→疲劳
+  syllabus: 第10章·步态分析—理解—理论第3-4学时
+  textbook: Neumann Ch.15; 基础肌动学 Ch.10
+  courseware: 09 步态/步态分析.key
+  exercises: []
+  exams: []
+  clinical: 步态异常→能量消耗增加→疲劳
+- id: KE_109
+  name: 常见异常步态
+  module: 步态
+  chapter: 步态分析基础
+  type: clinical
+  difficulty: 4
+  importance: 5
+  desc: 常见异常步态：Trendelenburg步态（臀中肌无力）、跨栏步（足下垂）、剪刀步（内收肌痉挛）、减痛步态（疼痛回避）、短腿步态（双下肢不等长）；临床意义：异常步态分析指导康复干预
+  syllabus: 第10章·步态分析—掌握/重点—理论第5-6学时
+  textbook: Neumann Ch.15; 基础肌动学 Ch.10
+  courseware: 09 步态/步态分析.key
+  exercises:
+  - 简答题-异常步态类型
+  - 选择题-异常步态识别
+  exams:
+  - 2024A卷-相关选择题
+  clinical: 异常步态分析指导康复干预
+- id: KE_110
+  name: 步态分析临床应用
+  module: 步态
+  chapter: 步态分析基础
+  type: clinical
+  difficulty: 4
+  importance: 4
+  desc: 步态分析临床应用：评估步行功能、识别步态障碍原因、指导康复方案制定、评估治疗效果；临床意义：步态分析是神经科/骨科/康复科重要评估工具
+  syllabus: 第10章·步态分析—掌握—理论第5-6学时
+  textbook: Neumann Ch.15; 基础肌动学 Ch.10
+  courseware: 09 步态/步态分析.key
+  exercises:
+  - 综合分析题-步态分析
+  exams: []
+  clinical: 步态分析是神经科/骨科/康复科重要评估工具
+- id: KE_111
+  name: 步态训练原则
+  module: 步态
+  chapter: 步态分析基础
+  type: skill
+  difficulty: 3
+  importance: 4
+  desc: 步态训练原则：先改善关节活动度和肌力、再训练平衡和协调、最后进行步态模式训练；临床意义：步态训练是康复治疗核心内容
+  syllabus: 第10章·步态分析—掌握—实训课
+  textbook: 基础肌动学 Ch.10
+  courseware: 09 步态/步态分析.key
+  exercises:
+  - 实践题-步态训练
+  exams: []
+  clinical: 步态训练是康复治疗核心内容
+- id: KE_112
+  name: 运动链概念
+  module: 综合
+  chapter: 运动链与功能整合
+  type: concept
+  difficulty: 3
+  importance: 4
+  desc: 运动链（KineticChain）指一系列关节和肌肉协同完成运动的系统；临床意义：前交叉韧带损伤康复中开链/闭链运动选择
+  syllabus: 综合应用—掌握—理论课
+  textbook: Neumann Ch.1; 基础肌动学
+  courseware: 01 绪论与基础/01 关节肌动学基础.pptx
+  exercises:
+  - 选择题-开链/闭链运动
+  exams: []
+  clinical: 前交叉韧带损伤康复中开链/闭链运动选择
+- id: KE_113
+  name: 肌肉收缩类型
+  module: 综合
+  chapter: 运动链与功能整合
+  type: concept
+  difficulty: 2
+  importance: 4
+  desc: 肌肉收缩类型：向心收缩（肌肉缩短）、离心收缩（肌肉延长）、等长收缩（肌肉长度不变）；临床意义：离心训练用于肌腱病康复
+  syllabus: 综合应用—掌握—理论课
+  textbook: Neumann Ch.1; 基础肌动学
+  courseware: 01 绪论与基础/01 关节肌动学基础.pptx
+  exercises:
+  - 选择题-肌肉收缩类型
+  exams: []
+  clinical: 离心训练用于肌腱病康复
+- id: KE_114
+  name: 肌肉功能评估
+  module: 综合
+  chapter: 运动链与功能整合
+  type: skill
+  difficulty: 3
+  importance: 4
+  desc: 肌肉功能评估包括：肌力评估（徒手肌力检查徒手肌力检查）、肌张力评估、肌肉长度评估、肌肉激活时序评估；临床意义：肌肉功能评估是康复评估基础
+  syllabus: 综合应用—掌握—实训课
+  textbook: 基础肌动学
+  courseware: 实训课件
+  exercises:
+  - 实践题-肌力评估
+  exams: []
+  clinical: 肌肉功能评估是康复评估基础
+- id: KE_115
+  name: 关节活动度评估
+  module: 综合
+  chapter: 运动链与功能整合
+  type: skill
+  difficulty: 2
+  importance: 5
+  desc: 关节活动度（关节活动度）评估：主动ROM（主动关节活动度）和被动ROM（被动关节活动度）；临床意义：ROM评估是关节功能障碍评估基础
+  syllabus: 综合应用—掌握—实训课
+  textbook: 基础肌动学
+  courseware: 实训课件
+  exercises:
+  - 实践题-关节活动度测量
+  exams: []
+  clinical: ROM评估是关节功能障碍评估基础
+- id: KE_116
+  name: 关节松动术原理
+  module: 综合
+  chapter: 运动链与功能整合
+  type: theory
+  difficulty: 4
+  importance: 5
+  desc: 关节松动术（JointMobilization）基于关节运动学和凹凸定律，通过被动关节面滑动改善关节活动度；Maitland分级：I-IV级振动、III-IV级牵伸；临床意义：关节松动术治疗关节活动受限
+  syllabus: 综合应用—掌握/重点—实训课
+  textbook: 基础肌动学; 关节松动术
+  courseware: 实训课件
+  exercises:
+  - 简答题-关节松动术原理
+  - 实践题-关节松动术操作
+  exams:
+  - 2024A卷-相关概念
+  clinical: 关节松动术治疗关节活动受限
+- id: KE_117
+  name: 肌力训练原则
+  module: 综合
+  chapter: 运动链与功能整合
+  type: theory
+  difficulty: 3
+  importance: 4
+  desc: 肌力训练原则：超负荷原则、特异性原则、可逆性原则；训练方法：等长训练、等张训练、等速训练；渐进抗阻训练（渐进抗阻训练）常用；临床意义：肌力训练是康复治疗核心
+  syllabus: 综合应用—掌握—实训课
+  textbook: 基础肌动学
+  courseware: 实训课件
+  exercises:
+  - 选择题-肌力训练原则
+  exams: []
+  clinical: 肌力训练是康复治疗核心
+- id: KE_118
+  name: 拉伸技术
+  module: 综合
+  chapter: 运动链与功能整合
+  type: skill
+  difficulty: 2
+  importance: 4
+  desc: 拉伸技术：静态拉伸（持续30-60秒）、动态拉伸、PNF拉伸（收缩-放松技术）；临床意义：拉伸改善肌肉紧张和关节活动受限
+  syllabus: 综合应用—掌握—实训课
+  textbook: 基础肌动学
+  courseware: 实训课件
+  exercises:
+  - 实践题-拉伸技术
+  exams: []
+  clinical: 拉伸改善肌肉紧张和关节活动受限
+- id: KE_119
+  name: 平衡与协调训练
+  module: 综合
+  chapter: 运动链与功能整合
+  type: skill
+  difficulty: 3
+  importance: 4
+  desc: 平衡训练：静态平衡→动态平衡→功能性平衡；临床意义：平衡训练预防跌倒
+  syllabus: 综合应用—掌握—实训课
+  textbook: 基础肌动学
+  courseware: 实训课件
+  exercises:
+  - 实践题-平衡训练
+  exams: []
+  clinical: 平衡训练预防跌倒
+- id: KE_120
+  name: 功能性训练
+  module: 综合
+  chapter: 运动链与功能整合
+  type: skill
+  difficulty: 3
+  importance: 4
+  desc: 功能性训练模拟日常生活活动，强调多关节、多平面运动；临床意义：功能性训练提高日常生活能力
+  syllabus: 综合应用—掌握—实训课
+  textbook: 基础肌动学
+  courseware: 实训课件
+  exercises:
+  - 实践题-功能性训练
+  exams: []
+  clinical: 功能性训练提高日常生活能力
+- id: KE_121
+  name: 运动损伤预防
+  module: 综合
+  chapter: 运动链与功能整合
+  type: clinical
+  difficulty: 3
+  importance: 4
+  desc: 运动损伤预防策略：充分热身、正确技术、渐进负荷、充足恢复、防护装备；临床意义：运动损伤预防是康复医学重要内容
+  syllabus: 综合应用—掌握—理论课
+  textbook: 基础肌动学
+  courseware: 实训课件
+  exercises:
+  - 选择题-损伤预防
+  exams: []
+  clinical: 运动损伤预防是康复医学重要内容
+- id: KE_122
+  name: 姿势评估与矫正
+  module: 综合
+  chapter: 运动链与功能整合
+  type: clinical
+  difficulty: 3
+  importance: 4
+  desc: 姿势评估：正面观、侧面观、后面观；临床意义：姿势矫正预防肌肉骨骼疼痛
+  syllabus: 综合应用—掌握—实训课
+  textbook: 基础肌动学
+  courseware: 实训课件
+  exercises:
+  - 实践题-姿势评估
+  exams: []
+  clinical: 姿势矫正预防肌肉骨骼疼痛
+- id: KE_123
+  name: 核心稳定性训练
+  module: 综合
+  chapter: 运动链与功能整合
+  type: skill
+  difficulty: 3
+  importance: 5
+  desc: 核心稳定性指躯干肌肉控制脊柱和骨盆位置的能力；临床意义：核心稳定性训练是下背痛康复核心
+  syllabus: 综合应用—掌握/重点—实训课
+  textbook: 基础肌动学
+  courseware: 实训课件
+  exercises:
+  - 实践题-核心训练
+  exams:
+  - 2024A卷-相关概念
+  clinical: 核心稳定性训练是下背痛康复核心
+- id: KE_124
+  name: 运动学综合应用
+  module: 综合
+  chapter: 运动链与功能整合
+  type: synthesis
+  difficulty: 5
+  importance: 5
+  desc: 运动学综合应用：整合解剖学、生物力学、神经学知识，分析运动功能障碍，制定康复方案；临床意义：运动学综合应用是康复治疗师核心能力
+  syllabus: 综合应用—掌握—理论+实训
+  textbook: Neumann; 基础肌动学
+  courseware: 综合课件
+  exercises:
+  - 综合分析题-运动学综合应用
+  exams:
+  - 2024A卷-综合分析题
+  clinical: 运动学综合应用是康复治疗师核心能力

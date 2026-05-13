@@ -1,0 +1,31 @@
+# Mac
+.DS_Store
+__pycache__/
+*.pyc
+.venv/
+
+# 大文件（不推送到 Git，用其他方式同步）
+*.pdf
+*.pptx
+*.docx
+*.key
+
+# 临时文件
+*.tmp
+*.bak
+*.log
+sync.log
+
+# Streamlit secrets
+.streamlit/secrets.toml
+
+# PyVis may generate a top-level lib/ directory during local rendering.
+# Keep scripts/lib tracked; it contains the vendored frontend assets used by the app.
+/lib/
+
+# 但保留模板文件（试题库需要）
+!试题导入模板.md
+
+# 其他
+.hermes/
+.clinerules
